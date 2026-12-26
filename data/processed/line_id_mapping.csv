@@ -1,0 +1,60 @@
+line_id,navitia_line_id,navitia_name,match_method
+line:IDFM:C00563,line:IDFM:C00563,CDG VAL,station_line_pipeline
+line:IDFM:C01371,line:IDFM:C01371,1,station_line_pipeline
+line:IDFM:C01372,line:IDFM:C01372,2,station_line_pipeline
+line:IDFM:C01373,line:IDFM:C01373,3,station_line_pipeline
+line:IDFM:C01374,line:IDFM:C01374,4,station_line_pipeline
+line:IDFM:C01375,line:IDFM:C01375,5,station_line_pipeline
+line:IDFM:C01376,line:IDFM:C01376,6,station_line_pipeline
+line:IDFM:C01377,line:IDFM:C01377,7,station_line_pipeline
+line:IDFM:C01378,line:IDFM:C01378,8,station_line_pipeline
+line:IDFM:C01379,line:IDFM:C01379,9,station_line_pipeline
+line:IDFM:C01380,line:IDFM:C01380,10,station_line_pipeline
+line:IDFM:C01381,line:IDFM:C01381,11,station_line_pipeline
+line:IDFM:C01382,line:IDFM:C01382,12,station_line_pipeline
+line:IDFM:C01383,line:IDFM:C01383,13,station_line_pipeline
+line:IDFM:C01384,line:IDFM:C01384,14,station_line_pipeline
+line:IDFM:C01386,line:IDFM:C01386,3B,station_line_pipeline
+line:IDFM:C01387,line:IDFM:C01387,7B,station_line_pipeline
+line:IDFM:C01388,line:IDFM:C01388,ORLYVAL,station_line_pipeline
+line:IDFM:C01389,line:IDFM:C01389,T1,station_line_pipeline
+line:IDFM:C01390,line:IDFM:C01390,T2,station_line_pipeline
+line:IDFM:C01391,line:IDFM:C01391,T3a,station_line_pipeline
+line:IDFM:C01679,line:IDFM:C01679,T3b,station_line_pipeline
+line:IDFM:C01684,line:IDFM:C01684,T5,station_line_pipeline
+line:IDFM:C01727,line:IDFM:C01727,C,station_line_pipeline
+line:IDFM:C01728,line:IDFM:C01728,D,station_line_pipeline
+line:IDFM:C01729,line:IDFM:C01729,E,station_line_pipeline
+line:IDFM:C01730,line:IDFM:C01730,P,station_line_pipeline
+line:IDFM:C01731,line:IDFM:C01731,R,station_line_pipeline
+line:IDFM:C01736,line:IDFM:C01736,N,station_line_pipeline
+line:IDFM:C01737,line:IDFM:C01737,H,station_line_pipeline
+line:IDFM:C01738,line:IDFM:C01738,K,station_line_pipeline
+line:IDFM:C01739,line:IDFM:C01739,J,station_line_pipeline
+line:IDFM:C01740,line:IDFM:C01740,L,station_line_pipeline
+line:IDFM:C01741,line:IDFM:C01741,U,station_line_pipeline
+line:IDFM:C01742,line:IDFM:C01742,A,station_line_pipeline
+line:IDFM:C01743,line:IDFM:C01743,B,station_line_pipeline
+line:IDFM:C01744,line:IDFM:C01744,TER Centre - Val de Loire,station_line_pipeline
+line:IDFM:C01745,line:IDFM:C01745,TER Bourgogne - Franche-Comté,station_line_pipeline
+line:IDFM:C01746,line:IDFM:C01746,TER Hauts-de-France,station_line_pipeline
+line:IDFM:C01747,line:IDFM:C01747,TER Grand-Est,station_line_pipeline
+line:IDFM:C01748,line:IDFM:C01748,TER Normandie,station_line_pipeline
+line:IDFM:C01774,line:IDFM:C01774,T7,station_line_pipeline
+line:IDFM:C01794,line:IDFM:C01794,T6,station_line_pipeline
+line:IDFM:C01795,line:IDFM:C01795,T8,station_line_pipeline
+line:IDFM:C01843,line:IDFM:C01843,T4,station_line_pipeline
+line:IDFM:C01857,line:IDFM:C01857,TER Centre - Val-de-Loire,station_line_pipeline
+line:IDFM:C01863,line:IDFM:C01863,TER Hauts-de-France,station_line_pipeline
+line:IDFM:C01999,line:IDFM:C01999,T11,station_line_pipeline
+line:IDFM:C02317,line:IDFM:C02317,T9,station_line_pipeline
+line:IDFM:C02344,line:IDFM:C02344,T13,station_line_pipeline
+line:IDFM:C02368,line:IDFM:C02368,TER Centre - Val de Loire,station_line_pipeline
+line:IDFM:C02370,line:IDFM:C02370,TER Normandie,station_line_pipeline
+line:IDFM:C02375,line:IDFM:C02375,TER Normandie,station_line_pipeline
+line:IDFM:C02528,line:IDFM:C02528,T10,station_line_pipeline
+line:IDFM:C02529,line:IDFM:C02529,T12,station_line_pipeline
+line:IDFM:C02666,line:IDFM:C02666,C1,station_line_pipeline
+line:IDFM:C02711,line:IDFM:C02711,V,station_line_pipeline
+line:IDFM:C02732,line:IDFM:C02732,T14,station_line_pipeline
+line:IDFM:C01385,line:IDFM:C01385,FUNICULAIRE,station_line_pipeline

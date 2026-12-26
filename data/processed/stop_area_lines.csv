@@ -1,0 +1,1499 @@
+stop_area_id,navitia_line_id,navitia_line_name
+stop_area:IDFM:411281,line:IDFM:C01843,T4
+stop_area:IDFM:411284,line:IDFM:C01843,T4
+stop_area:IDFM:411318,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:411327,line:IDFM:C01737,H
+stop_area:IDFM:411327,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:411330,line:IDFM:C01737,H
+stop_area:IDFM:411330,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:411333,line:IDFM:C01737,H
+stop_area:IDFM:411333,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:411339,line:IDFM:C01739,J
+stop_area:IDFM:411343,line:IDFM:C01739,J
+stop_area:IDFM:411346,line:IDFM:C01739,J
+stop_area:IDFM:411349,line:IDFM:C01739,J
+stop_area:IDFM:411363,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:411366,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:411373,line:IDFM:C01730,P
+stop_area:IDFM:411376,line:IDFM:C01730,P
+stop_area:IDFM:411379,line:IDFM:C01730,P
+stop_area:IDFM:411379,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:411382,line:IDFM:C01730,P
+stop_area:IDFM:411382,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:411385,line:IDFM:C01730,P
+stop_area:IDFM:411385,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:411388,line:IDFM:C01738,K
+stop_area:IDFM:411388,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:411391,line:IDFM:C01738,K
+stop_area:IDFM:411391,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:411397,line:IDFM:C01738,K
+stop_area:IDFM:411397,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:411406,line:IDFM:C01738,K
+stop_area:IDFM:411406,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:411419,line:IDFM:C01728,D
+stop_area:IDFM:411422,line:IDFM:C01728,D
+stop_area:IDFM:411422,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:411429,line:IDFM:C01728,D
+stop_area:IDFM:411429,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:411441,line:IDFM:C01728,D
+stop_area:IDFM:411441,line:IDFM:C01737,H
+stop_area:IDFM:411441,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:411441,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:411444,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:411447,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:411450,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:411453,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:411456,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:411459,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:411462,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:411465,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:411468,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:411474,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:411477,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:411480,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:411483,line:IDFM:C01731,R
+stop_area:IDFM:411483,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:411486,line:IDFM:C01728,D
+stop_area:IDFM:411489,line:IDFM:C01731,R
+stop_area:IDFM:411489,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:411493,line:IDFM:C01736,N
+stop_area:IDFM:411493,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:411496,line:IDFM:C01736,N
+stop_area:IDFM:411496,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:411499,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:411502,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:411505,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:411508,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:411512,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:412687,line:IDFM:C01383,13
+stop_area:IDFM:412697,line:IDFM:C01742,A
+stop_area:IDFM:412992,line:IDFM:C01378,8
+stop_area:IDFM:415852,line:IDFM:C01371,1
+stop_area:IDFM:415852,line:IDFM:C01381,11
+stop_area:IDFM:416744,line:IDFM:C01794,T6
+stop_area:IDFM:420144,line:IDFM:C01794,T6
+stop_area:IDFM:420463,line:IDFM:C01794,T6
+stop_area:IDFM:422067,line:IDFM:C01740,L
+stop_area:IDFM:422067,line:IDFM:C01741,U
+stop_area:IDFM:422420,line:IDFM:C01740,L
+stop_area:IDFM:422420,line:IDFM:C01794,T6
+stop_area:IDFM:422455,line:IDFM:C01794,T6
+stop_area:IDFM:422776,line:IDFM:C01728,D
+stop_area:IDFM:422776,line:IDFM:C01731,R
+stop_area:IDFM:423879,line:IDFM:C01794,T6
+stop_area:IDFM:423879,line:IDFM:C02528,T10
+stop_area:IDFM:424296,line:IDFM:C01736,N
+stop_area:IDFM:424296,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:424396,line:IDFM:C01727,C
+stop_area:IDFM:424396,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:424926,line:IDFM:C01679,T3b
+stop_area:IDFM:425723,line:IDFM:C02528,T10
+stop_area:IDFM:425730,line:IDFM:C02528,T10
+stop_area:IDFM:425779,line:IDFM:C01371,1
+stop_area:IDFM:426083,line:IDFM:C01999,T11
+stop_area:IDFM:426093,line:IDFM:C01999,T11
+stop_area:IDFM:426280,line:IDFM:C01381,11
+stop_area:IDFM:426280,line:IDFM:C01729,E
+stop_area:IDFM:426280,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:427076,line:IDFM:C01391,T3a
+stop_area:IDFM:427230,line:IDFM:C01743,B
+stop_area:IDFM:461505,line:IDFM:C01383,13
+stop_area:IDFM:461505,line:IDFM:C01794,T6
+stop_area:IDFM:461959,line:IDFM:C01389,T1
+stop_area:IDFM:462934,line:IDFM:C01729,E
+stop_area:IDFM:462934,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:463564,line:IDFM:C01371,1
+stop_area:IDFM:463564,line:IDFM:C01375,5
+stop_area:IDFM:463564,line:IDFM:C01378,8
+stop_area:IDFM:463754,line:IDFM:C01736,N
+stop_area:IDFM:463754,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:463754,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:463843,line:IDFM:C01739,J
+stop_area:IDFM:463850,line:IDFM:C01736,N
+stop_area:IDFM:463850,line:IDFM:C01741,U
+stop_area:IDFM:463850,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:473829,line:IDFM:C01376,6
+stop_area:IDFM:474149,line:IDFM:C01377,7
+stop_area:IDFM:474150,line:IDFM:C01379,9
+stop_area:IDFM:474151,line:IDFM:C01728,D
+stop_area:IDFM:474151,line:IDFM:C01742,A
+stop_area:IDFM:474151,line:IDFM:C01743,B
+stop_area:IDFM:474152,line:IDFM:C01372,2
+stop_area:IDFM:474152,line:IDFM:C01679,T3b
+stop_area:IDFM:477278,line:IDFM:C01843,T4
+stop_area:IDFM:477285,line:IDFM:C01843,T4
+stop_area:IDFM:477288,line:IDFM:C01843,T4
+stop_area:IDFM:478505,line:IDFM:C01727,C
+stop_area:IDFM:478505,line:IDFM:C01728,D
+stop_area:IDFM:478505,line:IDFM:C01731,R
+stop_area:IDFM:478505,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:478648,line:IDFM:C01843,T4
+stop_area:IDFM:478733,line:IDFM:C01729,E
+stop_area:IDFM:478855,line:IDFM:C01727,C
+stop_area:IDFM:478855,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:478860,line:IDFM:C01384,14
+stop_area:IDFM:478883,line:IDFM:C01374,4
+stop_area:IDFM:478883,line:IDFM:C01679,T3b
+stop_area:IDFM:478885,line:IDFM:C01377,7
+stop_area:IDFM:478926,line:IDFM:C01742,A
+stop_area:IDFM:479068,line:IDFM:C01374,4
+stop_area:IDFM:479928,line:IDFM:C01379,9
+stop_area:IDFM:480872,line:IDFM:C02528,T10
+stop_area:IDFM:480927,line:IDFM:C02344,T13
+stop_area:IDFM:480950,line:IDFM:C02344,T13
+stop_area:IDFM:480951,line:IDFM:C02344,T13
+stop_area:IDFM:480952,line:IDFM:C02344,T13
+stop_area:IDFM:482368,line:IDFM:C01373,3
+stop_area:IDFM:482368,line:IDFM:C01379,9
+stop_area:IDFM:483315,line:IDFM:C01374,4
+stop_area:IDFM:486959,line:IDFM:C02529,T12
+stop_area:IDFM:486992,line:IDFM:C02529,T12
+stop_area:IDFM:486996,line:IDFM:C02529,T12
+stop_area:IDFM:486998,line:IDFM:C02529,T12
+stop_area:IDFM:488087,line:IDFM:C01729,E
+stop_area:IDFM:490779,line:IDFM:C01381,11
+stop_area:IDFM:490782,line:IDFM:C01381,11
+stop_area:IDFM:490783,line:IDFM:C01381,11
+stop_area:IDFM:490784,line:IDFM:C01384,14
+stop_area:IDFM:490918,line:IDFM:C01679,T3b
+stop_area:IDFM:490919,line:IDFM:C01679,T3b
+stop_area:IDFM:492980,line:IDFM:C01727,C
+stop_area:IDFM:59403,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59420,line:IDFM:C01728,D
+stop_area:IDFM:59429,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59447,line:IDFM:C01728,D
+stop_area:IDFM:59450,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59470,line:IDFM:C01728,D
+stop_area:IDFM:59531,line:IDFM:C01727,C
+stop_area:IDFM:59565,line:IDFM:C01728,D
+stop_area:IDFM:59661,line:IDFM:C01728,D
+stop_area:IDFM:59678,line:IDFM:C01727,C
+stop_area:IDFM:59678,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59734,line:IDFM:C01727,C
+stop_area:IDFM:59734,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59761,line:IDFM:C01727,C
+stop_area:IDFM:59761,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59825,line:IDFM:C01728,D
+stop_area:IDFM:59830,line:IDFM:C01727,C
+stop_area:IDFM:59830,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59836,line:IDFM:C01727,C
+stop_area:IDFM:59836,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59842,line:IDFM:C01727,C
+stop_area:IDFM:59842,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59843,line:IDFM:C01727,C
+stop_area:IDFM:59882,line:IDFM:C01727,C
+stop_area:IDFM:59882,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59940,line:IDFM:C01727,C
+stop_area:IDFM:59940,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59948,line:IDFM:C01727,C
+stop_area:IDFM:59948,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:59953,line:IDFM:C01728,D
+stop_area:IDFM:59953,line:IDFM:C01731,R
+stop_area:IDFM:59984,line:IDFM:C01728,D
+stop_area:IDFM:60006,line:IDFM:C01728,D
+stop_area:IDFM:60006,line:IDFM:C01731,R
+stop_area:IDFM:60028,line:IDFM:C01727,C
+stop_area:IDFM:60028,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:60052,line:IDFM:C01727,C
+stop_area:IDFM:60052,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:60072,line:IDFM:C01727,C
+stop_area:IDFM:60072,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:60084,line:IDFM:C01728,D
+stop_area:IDFM:60115,line:IDFM:C01727,C
+stop_area:IDFM:60115,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:60124,line:IDFM:C01728,D
+stop_area:IDFM:60124,line:IDFM:C01731,R
+stop_area:IDFM:60247,line:IDFM:C01727,C
+stop_area:IDFM:60247,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:60309,line:IDFM:C01728,D
+stop_area:IDFM:60309,line:IDFM:C01731,R
+stop_area:IDFM:60387,line:IDFM:C02529,T12
+stop_area:IDFM:60422,line:IDFM:C01728,D
+stop_area:IDFM:60448,line:IDFM:C02529,T12
+stop_area:IDFM:60450,line:IDFM:C01728,D
+stop_area:IDFM:60450,line:IDFM:C02529,T12
+stop_area:IDFM:60454,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:60522,line:IDFM:C01728,D
+stop_area:IDFM:60522,line:IDFM:C01731,R
+stop_area:IDFM:60536,line:IDFM:C01727,C
+stop_area:IDFM:60536,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:60542,line:IDFM:C01728,D
+stop_area:IDFM:60665,line:IDFM:C01736,N
+stop_area:IDFM:60665,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:60776,line:IDFM:C02529,T12
+stop_area:IDFM:60785,line:IDFM:C01727,C
+stop_area:IDFM:60785,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:60797,line:IDFM:C01728,D
+stop_area:IDFM:60839,line:IDFM:C01728,D
+stop_area:IDFM:60839,line:IDFM:C01731,R
+stop_area:IDFM:60856,line:IDFM:C02529,T12
+stop_area:IDFM:60892,line:IDFM:C02529,T12
+stop_area:IDFM:60915,line:IDFM:C01727,C
+stop_area:IDFM:60915,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:60915,line:IDFM:C02529,T12
+stop_area:IDFM:60981,line:IDFM:C01728,D
+stop_area:IDFM:60981,line:IDFM:C01731,R
+stop_area:IDFM:60985,line:IDFM:C02529,T12
+stop_area:IDFM:60987,line:IDFM:C01727,C
+stop_area:IDFM:60987,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:61094,line:IDFM:C01731,R
+stop_area:IDFM:61094,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61145,line:IDFM:C01731,R
+stop_area:IDFM:61145,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61218,line:IDFM:C01731,R
+stop_area:IDFM:61218,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61318,line:IDFM:C01731,R
+stop_area:IDFM:61318,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61327,line:IDFM:C01731,R
+stop_area:IDFM:61327,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61410,line:IDFM:C01731,R
+stop_area:IDFM:61410,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61410,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61412,line:IDFM:C01731,R
+stop_area:IDFM:61412,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61414,line:IDFM:C01731,R
+stop_area:IDFM:61414,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61423,line:IDFM:C01731,R
+stop_area:IDFM:61423,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61450,line:IDFM:C01731,R
+stop_area:IDFM:61450,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61480,line:IDFM:C01731,R
+stop_area:IDFM:61480,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61480,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61537,line:IDFM:C01731,R
+stop_area:IDFM:61537,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61579,line:IDFM:C01731,R
+stop_area:IDFM:61579,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61579,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61630,line:IDFM:C01731,R
+stop_area:IDFM:61630,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61658,line:IDFM:C01731,R
+stop_area:IDFM:61658,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61727,line:IDFM:C01731,R
+stop_area:IDFM:61727,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61727,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61763,line:IDFM:C01731,R
+stop_area:IDFM:61763,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61767,line:IDFM:C01731,R
+stop_area:IDFM:61767,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61826,line:IDFM:C01731,R
+stop_area:IDFM:61826,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61850,line:IDFM:C01728,D
+stop_area:IDFM:61850,line:IDFM:C01731,R
+stop_area:IDFM:61858,line:IDFM:C01730,P
+stop_area:IDFM:61858,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:61926,line:IDFM:C01728,D
+stop_area:IDFM:61926,line:IDFM:C01731,R
+stop_area:IDFM:61926,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:61926,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:61943,line:IDFM:C01728,D
+stop_area:IDFM:61943,line:IDFM:C01731,R
+stop_area:IDFM:61961,line:IDFM:C01730,P
+stop_area:IDFM:61976,line:IDFM:C01728,D
+stop_area:IDFM:61976,line:IDFM:C01731,R
+stop_area:IDFM:62003,line:IDFM:C01728,D
+stop_area:IDFM:62003,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:62003,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:62064,line:IDFM:C01730,P
+stop_area:IDFM:62139,line:IDFM:C01730,P
+stop_area:IDFM:62168,line:IDFM:C01730,P
+stop_area:IDFM:62168,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:62172,line:IDFM:C01728,D
+stop_area:IDFM:62172,line:IDFM:C01731,R
+stop_area:IDFM:62176,line:IDFM:C01728,D
+stop_area:IDFM:62176,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:62176,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:62290,line:IDFM:C01728,D
+stop_area:IDFM:62290,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:62290,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:62351,line:IDFM:C01730,P
+stop_area:IDFM:62351,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:62412,line:IDFM:C01728,D
+stop_area:IDFM:62412,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:62412,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:62471,line:IDFM:C01730,P
+stop_area:IDFM:62471,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:62558,line:IDFM:C01728,D
+stop_area:IDFM:62558,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:62558,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:62596,line:IDFM:C01728,D
+stop_area:IDFM:62596,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:62596,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:62667,line:IDFM:C02529,T12
+stop_area:IDFM:62804,line:IDFM:C01736,N
+stop_area:IDFM:62804,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:62825,line:IDFM:C01743,B
+stop_area:IDFM:62851,line:IDFM:C01743,B
+stop_area:IDFM:62890,line:IDFM:C01743,B
+stop_area:IDFM:62892,line:IDFM:C01743,B
+stop_area:IDFM:62939,line:IDFM:C02529,T12
+stop_area:IDFM:62951,line:IDFM:C01743,B
+stop_area:IDFM:62977,line:IDFM:C02529,T12
+stop_area:IDFM:62978,line:IDFM:C01743,B
+stop_area:IDFM:63025,line:IDFM:C01743,B
+stop_area:IDFM:63029,line:IDFM:C01743,B
+stop_area:IDFM:63044,line:IDFM:C01728,D
+stop_area:IDFM:63044,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:63044,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:63067,line:IDFM:C01743,B
+stop_area:IDFM:63071,line:IDFM:C01728,D
+stop_area:IDFM:63071,line:IDFM:C01731,R
+stop_area:IDFM:63071,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:63072,line:IDFM:C01728,D
+stop_area:IDFM:63072,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:63072,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:63134,line:IDFM:C01727,C
+stop_area:IDFM:63134,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:63175,line:IDFM:C01743,B
+stop_area:IDFM:63240,line:IDFM:C01736,N
+stop_area:IDFM:63240,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:63244,line:IDFM:C01727,C
+stop_area:IDFM:63244,line:IDFM:C01743,B
+stop_area:IDFM:63244,line:IDFM:C02529,T12
+stop_area:IDFM:63244,line:IDFM:C02711,V
+stop_area:IDFM:63278,line:IDFM:C01388,ORLYVAL
+stop_area:IDFM:63278,line:IDFM:C01774,T7
+stop_area:IDFM:63284,line:IDFM:C01384,14
+stop_area:IDFM:63284,line:IDFM:C01388,ORLYVAL
+stop_area:IDFM:63320,line:IDFM:C01727,C
+stop_area:IDFM:63320,line:IDFM:C01743,B
+stop_area:IDFM:63352,line:IDFM:C02711,V
+stop_area:IDFM:63369,line:IDFM:C01736,N
+stop_area:IDFM:63369,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:63404,line:IDFM:C02711,V
+stop_area:IDFM:63426,line:IDFM:C01736,N
+stop_area:IDFM:63426,line:IDFM:C01741,U
+stop_area:IDFM:63426,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:63454,line:IDFM:C02711,V
+stop_area:IDFM:63523,line:IDFM:C02711,V
+stop_area:IDFM:63594,line:IDFM:C02711,V
+stop_area:IDFM:63703,line:IDFM:C01794,T6
+stop_area:IDFM:63706,line:IDFM:C01794,T6
+stop_area:IDFM:63717,line:IDFM:C01794,T6
+stop_area:IDFM:63812,line:IDFM:C01727,C
+stop_area:IDFM:63812,line:IDFM:C01736,N
+stop_area:IDFM:63812,line:IDFM:C01741,U
+stop_area:IDFM:63812,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:63880,line:IDFM:C01727,C
+stop_area:IDFM:63880,line:IDFM:C01736,N
+stop_area:IDFM:63880,line:IDFM:C01741,U
+stop_area:IDFM:63880,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:63880,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:63880,line:IDFM:C02711,V
+stop_area:IDFM:63886,line:IDFM:C01727,C
+stop_area:IDFM:63893,line:IDFM:C01736,N
+stop_area:IDFM:63893,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:63923,line:IDFM:C01727,C
+stop_area:IDFM:63923,line:IDFM:C01736,N
+stop_area:IDFM:63923,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:63923,line:IDFM:C01794,T6
+stop_area:IDFM:63923,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:63955,line:IDFM:C01736,N
+stop_area:IDFM:63955,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:63989,line:IDFM:C01740,L
+stop_area:IDFM:63999,line:IDFM:C01736,N
+stop_area:IDFM:63999,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:64021,line:IDFM:C01740,L
+stop_area:IDFM:64025,line:IDFM:C01736,N
+stop_area:IDFM:64025,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:64049,line:IDFM:C02344,T13
+stop_area:IDFM:64145,line:IDFM:C01736,N
+stop_area:IDFM:64145,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:64175,line:IDFM:C01736,N
+stop_area:IDFM:64175,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:64194,line:IDFM:C01736,N
+stop_area:IDFM:64194,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:64195,line:IDFM:C01736,N
+stop_area:IDFM:64195,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:64199,line:IDFM:C01736,N
+stop_area:IDFM:64199,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:64246,line:IDFM:C02344,T13
+stop_area:IDFM:64251,line:IDFM:C01740,L
+stop_area:IDFM:64301,line:IDFM:C01740,L
+stop_area:IDFM:64338,line:IDFM:C01736,N
+stop_area:IDFM:64341,line:IDFM:C01740,L
+stop_area:IDFM:64382,line:IDFM:C01740,L
+stop_area:IDFM:64382,line:IDFM:C02344,T13
+stop_area:IDFM:64405,line:IDFM:C01740,L
+stop_area:IDFM:64483,line:IDFM:C01742,A
+stop_area:IDFM:64514,line:IDFM:C01742,A
+stop_area:IDFM:64566,line:IDFM:C02344,T13
+stop_area:IDFM:64572,line:IDFM:C01736,N
+stop_area:IDFM:64582,line:IDFM:C01742,A
+stop_area:IDFM:64589,line:IDFM:C01742,A
+stop_area:IDFM:64589,line:IDFM:C02344,T13
+stop_area:IDFM:64622,line:IDFM:C02344,T13
+stop_area:IDFM:64674,line:IDFM:C01736,N
+stop_area:IDFM:64741,line:IDFM:C01739,J
+stop_area:IDFM:64741,line:IDFM:C01740,L
+stop_area:IDFM:64741,line:IDFM:C01742,A
+stop_area:IDFM:64741,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:64741,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:64758,line:IDFM:C01390,T2
+stop_area:IDFM:64883,line:IDFM:C01739,J
+stop_area:IDFM:64883,line:IDFM:C01742,A
+stop_area:IDFM:64883,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:64883,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:64918,line:IDFM:C01739,J
+stop_area:IDFM:64918,line:IDFM:C01740,L
+stop_area:IDFM:64918,line:IDFM:C01742,A
+stop_area:IDFM:64918,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:64918,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:64945,line:IDFM:C01736,N
+stop_area:IDFM:64949,line:IDFM:C01739,J
+stop_area:IDFM:64949,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:64949,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:65048,line:IDFM:C01739,J
+stop_area:IDFM:65048,line:IDFM:C01740,L
+stop_area:IDFM:65048,line:IDFM:C01742,A
+stop_area:IDFM:65048,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:65048,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:65051,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:65063,line:IDFM:C01739,J
+stop_area:IDFM:65110,line:IDFM:C01739,J
+stop_area:IDFM:65190,line:IDFM:C01739,J
+stop_area:IDFM:65190,line:IDFM:C01742,A
+stop_area:IDFM:65190,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:65190,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:65227,line:IDFM:C01737,H
+stop_area:IDFM:65227,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:65227,line:IDFM:C01999,T11
+stop_area:IDFM:65305,line:IDFM:C01727,C
+stop_area:IDFM:65326,line:IDFM:C01736,N
+stop_area:IDFM:65326,line:IDFM:C01739,J
+stop_area:IDFM:65326,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:65326,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:65360,line:IDFM:C01737,H
+stop_area:IDFM:65399,line:IDFM:C01739,J
+stop_area:IDFM:65441,line:IDFM:C01739,J
+stop_area:IDFM:65443,line:IDFM:C01739,J
+stop_area:IDFM:65485,line:IDFM:C01737,H
+stop_area:IDFM:65490,line:IDFM:C01739,J
+stop_area:IDFM:65490,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:65490,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:65542,line:IDFM:C01739,J
+stop_area:IDFM:65560,line:IDFM:C01684,T5
+stop_area:IDFM:65562,line:IDFM:C01737,H
+stop_area:IDFM:65562,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:65582,line:IDFM:C01684,T5
+stop_area:IDFM:65582,line:IDFM:C01728,D
+stop_area:IDFM:65586,line:IDFM:C01684,T5
+stop_area:IDFM:65604,line:IDFM:C01684,T5
+stop_area:IDFM:65618,line:IDFM:C01684,T5
+stop_area:IDFM:65659,line:IDFM:C01739,J
+stop_area:IDFM:65663,line:IDFM:C01737,H
+stop_area:IDFM:65668,line:IDFM:C01739,J
+stop_area:IDFM:65669,line:IDFM:C01727,C
+stop_area:IDFM:65669,line:IDFM:C01737,H
+stop_area:IDFM:65669,line:IDFM:C01739,J
+stop_area:IDFM:65691,line:IDFM:C01739,J
+stop_area:IDFM:65691,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:65691,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:65732,line:IDFM:C01739,J
+stop_area:IDFM:65749,line:IDFM:C01737,H
+stop_area:IDFM:65749,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:65752,line:IDFM:C01727,C
+stop_area:IDFM:65752,line:IDFM:C01737,H
+stop_area:IDFM:65770,line:IDFM:C01739,J
+stop_area:IDFM:65770,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:65770,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:65788,line:IDFM:C01739,J
+stop_area:IDFM:65827,line:IDFM:C01739,J
+stop_area:IDFM:65897,line:IDFM:C01739,J
+stop_area:IDFM:65910,line:IDFM:C01737,H
+stop_area:IDFM:65931,line:IDFM:C01736,N
+stop_area:IDFM:65931,line:IDFM:C01739,J
+stop_area:IDFM:65931,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:65931,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:65985,line:IDFM:C01739,J
+stop_area:IDFM:65988,line:IDFM:C01739,J
+stop_area:IDFM:65994,line:IDFM:C01739,J
+stop_area:IDFM:65994,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:65994,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:66005,line:IDFM:C01727,C
+stop_area:IDFM:66005,line:IDFM:C01737,H
+stop_area:IDFM:66009,line:IDFM:C01728,D
+stop_area:IDFM:66009,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:66063,line:IDFM:C01737,H
+stop_area:IDFM:66079,line:IDFM:C01737,H
+stop_area:IDFM:66079,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:66095,line:IDFM:C01739,J
+stop_area:IDFM:66157,line:IDFM:C01739,J
+stop_area:IDFM:66157,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:66321,line:IDFM:C01739,J
+stop_area:IDFM:66334,line:IDFM:C01739,J
+stop_area:IDFM:66335,line:IDFM:C01727,C
+stop_area:IDFM:66335,line:IDFM:C01737,H
+stop_area:IDFM:66338,line:IDFM:C01739,J
+stop_area:IDFM:66436,line:IDFM:C01740,L
+stop_area:IDFM:66436,line:IDFM:C01742,A
+stop_area:IDFM:66452,line:IDFM:C01737,H
+stop_area:IDFM:66484,line:IDFM:C01739,J
+stop_area:IDFM:66491,line:IDFM:C01727,C
+stop_area:IDFM:66491,line:IDFM:C01737,H
+stop_area:IDFM:66520,line:IDFM:C01737,H
+stop_area:IDFM:66533,line:IDFM:C01737,H
+stop_area:IDFM:66533,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:66535,line:IDFM:C01728,D
+stop_area:IDFM:66535,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:66557,line:IDFM:C01737,H
+stop_area:IDFM:66650,line:IDFM:C01728,D
+stop_area:IDFM:66654,line:IDFM:C01737,H
+stop_area:IDFM:66654,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:66659,line:IDFM:C01727,C
+stop_area:IDFM:66659,line:IDFM:C01737,H
+stop_area:IDFM:66672,line:IDFM:C01737,H
+stop_area:IDFM:66696,line:IDFM:C01740,L
+stop_area:IDFM:66696,line:IDFM:C01742,A
+stop_area:IDFM:66731,line:IDFM:C01739,J
+stop_area:IDFM:66741,line:IDFM:C01739,J
+stop_area:IDFM:66741,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:66795,line:IDFM:C01737,H
+stop_area:IDFM:66795,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:66798,line:IDFM:C01737,H
+stop_area:IDFM:66803,line:IDFM:C01727,C
+stop_area:IDFM:66803,line:IDFM:C01737,H
+stop_area:IDFM:66816,line:IDFM:C01727,C
+stop_area:IDFM:66816,line:IDFM:C01737,H
+stop_area:IDFM:66816,line:IDFM:C01739,J
+stop_area:IDFM:66834,line:IDFM:C01740,L
+stop_area:IDFM:66834,line:IDFM:C01742,A
+stop_area:IDFM:66858,line:IDFM:C01740,L
+stop_area:IDFM:66858,line:IDFM:C01742,A
+stop_area:IDFM:66915,line:IDFM:C01737,H
+stop_area:IDFM:66934,line:IDFM:C01737,H
+stop_area:IDFM:66952,line:IDFM:C01737,H
+stop_area:IDFM:66977,line:IDFM:C01739,J
+stop_area:IDFM:67000,line:IDFM:C01737,H
+stop_area:IDFM:67000,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:67016,line:IDFM:C01737,H
+stop_area:IDFM:67027,line:IDFM:C01737,H
+stop_area:IDFM:67056,line:IDFM:C01739,J
+stop_area:IDFM:67065,line:IDFM:C01737,H
+stop_area:IDFM:67072,line:IDFM:C01737,H
+stop_area:IDFM:67076,line:IDFM:C01739,J
+stop_area:IDFM:67107,line:IDFM:C01737,H
+stop_area:IDFM:67126,line:IDFM:C01737,H
+stop_area:IDFM:67131,line:IDFM:C01739,J
+stop_area:IDFM:67169,line:IDFM:C01737,H
+stop_area:IDFM:67169,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:67172,line:IDFM:C01737,H
+stop_area:IDFM:67176,line:IDFM:C01737,H
+stop_area:IDFM:67177,line:IDFM:C01737,H
+stop_area:IDFM:67180,line:IDFM:C01737,H
+stop_area:IDFM:67196,line:IDFM:C01739,J
+stop_area:IDFM:67227,line:IDFM:C01737,H
+stop_area:IDFM:67227,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:67241,line:IDFM:C01737,H
+stop_area:IDFM:67292,line:IDFM:C01737,H
+stop_area:IDFM:67292,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:67325,line:IDFM:C01737,H
+stop_area:IDFM:67325,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:67352,line:IDFM:C01739,J
+stop_area:IDFM:67476,line:IDFM:C01728,D
+stop_area:IDFM:67476,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:67476,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:67604,line:IDFM:C01730,P
+stop_area:IDFM:67625,line:IDFM:C01729,E
+stop_area:IDFM:67625,line:IDFM:C01730,P
+stop_area:IDFM:67658,line:IDFM:C01729,E
+stop_area:IDFM:67658,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:67805,line:IDFM:C01730,P
+stop_area:IDFM:67839,line:IDFM:C01729,E
+stop_area:IDFM:67839,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:67897,line:IDFM:C01729,E
+stop_area:IDFM:67897,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:67917,line:IDFM:C01730,P
+stop_area:IDFM:67920,line:IDFM:C01730,P
+stop_area:IDFM:67924,line:IDFM:C01730,P
+stop_area:IDFM:67944,line:IDFM:C01730,P
+stop_area:IDFM:68105,line:IDFM:C01742,A
+stop_area:IDFM:68123,line:IDFM:C01742,A
+stop_area:IDFM:68129,line:IDFM:C01742,A
+stop_area:IDFM:68153,line:IDFM:C01742,A
+stop_area:IDFM:68266,line:IDFM:C01742,A
+stop_area:IDFM:68293,line:IDFM:C02732,T14
+stop_area:IDFM:68311,line:IDFM:C02732,T14
+stop_area:IDFM:68385,line:IDFM:C01742,A
+stop_area:IDFM:68407,line:IDFM:C01729,E
+stop_area:IDFM:68407,line:IDFM:C01730,P
+stop_area:IDFM:68407,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:68419,line:IDFM:C01729,E
+stop_area:IDFM:68419,line:IDFM:C01730,P
+stop_area:IDFM:68419,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:68494,line:IDFM:C01730,P
+stop_area:IDFM:68494,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:68505,line:IDFM:C02732,T14
+stop_area:IDFM:68582,line:IDFM:C02732,T14
+stop_area:IDFM:68653,line:IDFM:C01730,P
+stop_area:IDFM:68653,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:68653,line:IDFM:C02732,T14
+stop_area:IDFM:68916,line:IDFM:C01743,B
+stop_area:IDFM:68916,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:68918,line:IDFM:C01730,P
+stop_area:IDFM:68918,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:68963,line:IDFM:C01730,P
+stop_area:IDFM:68963,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:68980,line:IDFM:C01730,P
+stop_area:IDFM:68980,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:68984,line:IDFM:C01730,P
+stop_area:IDFM:68984,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:69065,line:IDFM:C01738,K
+stop_area:IDFM:69065,line:IDFM:C01743,B
+stop_area:IDFM:69065,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:69072,line:IDFM:C01730,P
+stop_area:IDFM:69072,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:69136,line:IDFM:C01738,K
+stop_area:IDFM:69136,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:69162,line:IDFM:C01730,P
+stop_area:IDFM:69196,line:IDFM:C01738,K
+stop_area:IDFM:69196,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:69212,line:IDFM:C00563,CDG VAL
+stop_area:IDFM:69237,line:IDFM:C01730,P
+stop_area:IDFM:69254,line:IDFM:C01738,K
+stop_area:IDFM:69254,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:69300,line:IDFM:C01728,D
+stop_area:IDFM:69435,line:IDFM:C01730,P
+stop_area:IDFM:69450,line:IDFM:C01728,D
+stop_area:IDFM:69450,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:69466,line:IDFM:C01794,T6
+stop_area:IDFM:69487,line:IDFM:C01727,C
+stop_area:IDFM:69503,line:IDFM:C01740,L
+stop_area:IDFM:69503,line:IDFM:C01741,U
+stop_area:IDFM:69528,line:IDFM:C01736,N
+stop_area:IDFM:69528,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:69528,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:69533,line:IDFM:C01390,T2
+stop_area:IDFM:69554,line:IDFM:C01727,C
+stop_area:IDFM:69554,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:69568,line:IDFM:C01728,D
+stop_area:IDFM:69568,line:IDFM:C01731,R
+stop_area:IDFM:69568,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:69568,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:69568,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:69577,line:IDFM:C01774,T7
+stop_area:IDFM:69591,line:IDFM:C02666,C1
+stop_area:IDFM:69606,line:IDFM:C01774,T7
+stop_area:IDFM:69622,line:IDFM:C01743,B
+stop_area:IDFM:69625,line:IDFM:C01727,C
+stop_area:IDFM:69625,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:69633,line:IDFM:C01727,C
+stop_area:IDFM:69633,line:IDFM:C01774,T7
+stop_area:IDFM:69636,line:IDFM:C02666,C1
+stop_area:IDFM:69639,line:IDFM:C01727,C
+stop_area:IDFM:69647,line:IDFM:C01743,B
+stop_area:IDFM:69656,line:IDFM:C02317,T9
+stop_area:IDFM:69662,line:IDFM:C01727,C
+stop_area:IDFM:69662,line:IDFM:C02317,T9
+stop_area:IDFM:69670,line:IDFM:C01774,T7
+stop_area:IDFM:69671,line:IDFM:C01728,D
+stop_area:IDFM:69671,line:IDFM:C01731,R
+stop_area:IDFM:69671,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:69677,line:IDFM:C01384,14
+stop_area:IDFM:69677,line:IDFM:C01727,C
+stop_area:IDFM:69682,line:IDFM:C01727,C
+stop_area:IDFM:69685,line:IDFM:C02666,C1
+stop_area:IDFM:69700,line:IDFM:C01774,T7
+stop_area:IDFM:69719,line:IDFM:C02317,T9
+stop_area:IDFM:69721,line:IDFM:C01774,T7
+stop_area:IDFM:69729,line:IDFM:C01774,T7
+stop_area:IDFM:69742,line:IDFM:C02317,T9
+stop_area:IDFM:69759,line:IDFM:C01388,ORLYVAL
+stop_area:IDFM:69759,line:IDFM:C01743,B
+stop_area:IDFM:69762,line:IDFM:C01774,T7
+stop_area:IDFM:69781,line:IDFM:C02317,T9
+stop_area:IDFM:69807,line:IDFM:C02528,T10
+stop_area:IDFM:69813,line:IDFM:C01743,B
+stop_area:IDFM:69813,line:IDFM:C02528,T10
+stop_area:IDFM:69814,line:IDFM:C02528,T10
+stop_area:IDFM:69837,line:IDFM:C01774,T7
+stop_area:IDFM:69839,line:IDFM:C02528,T10
+stop_area:IDFM:69846,line:IDFM:C02317,T9
+stop_area:IDFM:69852,line:IDFM:C01727,C
+stop_area:IDFM:69852,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:69870,line:IDFM:C02317,T9
+stop_area:IDFM:69884,line:IDFM:C01378,8
+stop_area:IDFM:69884,line:IDFM:C02666,C1
+stop_area:IDFM:69888,line:IDFM:C01774,T7
+stop_area:IDFM:69906,line:IDFM:C01743,B
+stop_area:IDFM:69925,line:IDFM:C01774,T7
+stop_area:IDFM:69939,line:IDFM:C02317,T9
+stop_area:IDFM:69950,line:IDFM:C01728,D
+stop_area:IDFM:69950,line:IDFM:C01731,R
+stop_area:IDFM:69950,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:69974,line:IDFM:C01384,14
+stop_area:IDFM:69978,line:IDFM:C02528,T10
+stop_area:IDFM:70001,line:IDFM:C02317,T9
+stop_area:IDFM:70009,line:IDFM:C02528,T10
+stop_area:IDFM:70021,line:IDFM:C01378,8
+stop_area:IDFM:70022,line:IDFM:C01774,T7
+stop_area:IDFM:70027,line:IDFM:C02317,T9
+stop_area:IDFM:70033,line:IDFM:C01743,B
+stop_area:IDFM:70036,line:IDFM:C01774,T7
+stop_area:IDFM:70049,line:IDFM:C01794,T6
+stop_area:IDFM:70060,line:IDFM:C02528,T10
+stop_area:IDFM:70064,line:IDFM:C01727,C
+stop_area:IDFM:70064,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:70099,line:IDFM:C01794,T6
+stop_area:IDFM:70101,line:IDFM:C02317,T9
+stop_area:IDFM:70133,line:IDFM:C01743,B
+stop_area:IDFM:70143,line:IDFM:C01377,7
+stop_area:IDFM:70143,line:IDFM:C01774,T7
+stop_area:IDFM:70149,line:IDFM:C01794,T6
+stop_area:IDFM:70163,line:IDFM:C02528,T10
+stop_area:IDFM:70169,line:IDFM:C02317,T9
+stop_area:IDFM:70172,line:IDFM:C01378,8
+stop_area:IDFM:70186,line:IDFM:C01794,T6
+stop_area:IDFM:70198,line:IDFM:C02317,T9
+stop_area:IDFM:70210,line:IDFM:C01743,B
+stop_area:IDFM:70222,line:IDFM:C01794,T6
+stop_area:IDFM:70248,line:IDFM:C01377,7
+stop_area:IDFM:70263,line:IDFM:C01743,B
+stop_area:IDFM:70269,line:IDFM:C01378,8
+stop_area:IDFM:70273,line:IDFM:C02317,T9
+stop_area:IDFM:70310,line:IDFM:C01794,T6
+stop_area:IDFM:70313,line:IDFM:C01727,C
+stop_area:IDFM:70313,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:70350,line:IDFM:C02317,T9
+stop_area:IDFM:70358,line:IDFM:C01378,8
+stop_area:IDFM:70359,line:IDFM:C01742,A
+stop_area:IDFM:70362,line:IDFM:C01794,T6
+stop_area:IDFM:70375,line:IDFM:C01377,7
+stop_area:IDFM:70391,line:IDFM:C02317,T9
+stop_area:IDFM:70393,line:IDFM:C01742,A
+stop_area:IDFM:70396,line:IDFM:C01794,T6
+stop_area:IDFM:70412,line:IDFM:C01727,C
+stop_area:IDFM:70426,line:IDFM:C01378,8
+stop_area:IDFM:70427,line:IDFM:C01743,B
+stop_area:IDFM:70441,line:IDFM:C01374,4
+stop_area:IDFM:70445,line:IDFM:C01384,14
+stop_area:IDFM:70452,line:IDFM:C01377,7
+stop_area:IDFM:70486,line:IDFM:C02317,T9
+stop_area:IDFM:70488,line:IDFM:C01377,7
+stop_area:IDFM:70505,line:IDFM:C01736,N
+stop_area:IDFM:70505,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:70505,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:70515,line:IDFM:C01736,N
+stop_area:IDFM:70515,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:70515,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:70522,line:IDFM:C01378,8
+stop_area:IDFM:70537,line:IDFM:C01377,7
+stop_area:IDFM:70543,line:IDFM:C01743,B
+stop_area:IDFM:70549,line:IDFM:C02317,T9
+stop_area:IDFM:70562,line:IDFM:C01383,13
+stop_area:IDFM:70584,line:IDFM:C01736,N
+stop_area:IDFM:70584,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:70584,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:70586,line:IDFM:C01374,4
+stop_area:IDFM:70587,line:IDFM:C01390,T2
+stop_area:IDFM:70596,line:IDFM:C01377,7
+stop_area:IDFM:70596,line:IDFM:C01391,T3a
+stop_area:IDFM:70604,line:IDFM:C01377,7
+stop_area:IDFM:70604,line:IDFM:C01391,T3a
+stop_area:IDFM:70604,line:IDFM:C02317,T9
+stop_area:IDFM:70605,line:IDFM:C01391,T3a
+stop_area:IDFM:70612,line:IDFM:C01727,C
+stop_area:IDFM:70620,line:IDFM:C01391,T3a
+stop_area:IDFM:70622,line:IDFM:C01390,T2
+stop_area:IDFM:70623,line:IDFM:C01391,T3a
+stop_area:IDFM:70623,line:IDFM:C01743,B
+stop_area:IDFM:70626,line:IDFM:C01391,T3a
+stop_area:IDFM:70636,line:IDFM:C01377,7
+stop_area:IDFM:70636,line:IDFM:C01391,T3a
+stop_area:IDFM:70640,line:IDFM:C01742,A
+stop_area:IDFM:70645,line:IDFM:C01377,7
+stop_area:IDFM:70645,line:IDFM:C01384,14
+stop_area:IDFM:70648,line:IDFM:C01378,8
+stop_area:IDFM:70657,line:IDFM:C01374,4
+stop_area:IDFM:70657,line:IDFM:C01391,T3a
+stop_area:IDFM:70662,line:IDFM:C01390,T2
+stop_area:IDFM:70669,line:IDFM:C01391,T3a
+stop_area:IDFM:70671,line:IDFM:C01382,12
+stop_area:IDFM:70686,line:IDFM:C01740,L
+stop_area:IDFM:70686,line:IDFM:C01741,U
+stop_area:IDFM:70692,line:IDFM:C01390,T2
+stop_area:IDFM:70698,line:IDFM:C01379,9
+stop_area:IDFM:70705,line:IDFM:C01740,L
+stop_area:IDFM:70713,line:IDFM:C01740,L
+stop_area:IDFM:70721,line:IDFM:C01380,10
+stop_area:IDFM:70726,line:IDFM:C01390,T2
+stop_area:IDFM:70763,line:IDFM:C01390,T2
+stop_area:IDFM:70811,line:IDFM:C01390,T2
+stop_area:IDFM:70829,line:IDFM:C01740,L
+stop_area:IDFM:70829,line:IDFM:C01741,U
+stop_area:IDFM:70845,line:IDFM:C01390,T2
+stop_area:IDFM:70902,line:IDFM:C01742,A
+stop_area:IDFM:70940,line:IDFM:C01742,A
+stop_area:IDFM:70945,line:IDFM:C01742,A
+stop_area:IDFM:70956,line:IDFM:C01740,L
+stop_area:IDFM:70956,line:IDFM:C01742,A
+stop_area:IDFM:70969,line:IDFM:C01390,T2
+stop_area:IDFM:70972,line:IDFM:C01390,T2
+stop_area:IDFM:70975,line:IDFM:C01390,T2
+stop_area:IDFM:70983,line:IDFM:C01391,T3a
+stop_area:IDFM:70990,line:IDFM:C01382,12
+stop_area:IDFM:71001,line:IDFM:C01377,7
+stop_area:IDFM:71006,line:IDFM:C01383,13
+stop_area:IDFM:71006,line:IDFM:C01391,T3a
+stop_area:IDFM:71007,line:IDFM:C01391,T3a
+stop_area:IDFM:71013,line:IDFM:C01376,6
+stop_area:IDFM:71016,line:IDFM:C01390,T2
+stop_area:IDFM:71016,line:IDFM:C01727,C
+stop_area:IDFM:71018,line:IDFM:C01391,T3a
+stop_area:IDFM:71026,line:IDFM:C01376,6
+stop_area:IDFM:71030,line:IDFM:C01374,4
+stop_area:IDFM:71033,line:IDFM:C01375,5
+stop_area:IDFM:71033,line:IDFM:C01376,6
+stop_area:IDFM:71033,line:IDFM:C01377,7
+stop_area:IDFM:71034,line:IDFM:C01379,9
+stop_area:IDFM:71039,line:IDFM:C01383,13
+stop_area:IDFM:71041,line:IDFM:C01376,6
+stop_area:IDFM:71042,line:IDFM:C01390,T2
+stop_area:IDFM:71043,line:IDFM:C01376,6
+stop_area:IDFM:71045,line:IDFM:C01382,12
+stop_area:IDFM:71045,line:IDFM:C01390,T2
+stop_area:IDFM:71045,line:IDFM:C01391,T3a
+stop_area:IDFM:71054,line:IDFM:C01379,9
+stop_area:IDFM:71055,line:IDFM:C01391,T3a
+stop_area:IDFM:71056,line:IDFM:C01374,4
+stop_area:IDFM:71056,line:IDFM:C01376,6
+stop_area:IDFM:71056,line:IDFM:C01743,B
+stop_area:IDFM:71063,line:IDFM:C01375,5
+stop_area:IDFM:71073,line:IDFM:C01378,8
+stop_area:IDFM:71073,line:IDFM:C01391,T3a
+stop_area:IDFM:71075,line:IDFM:C01382,12
+stop_area:IDFM:71076,line:IDFM:C01377,7
+stop_area:IDFM:71084,line:IDFM:C01379,9
+stop_area:IDFM:71086,line:IDFM:C01378,8
+stop_area:IDFM:71088,line:IDFM:C01374,4
+stop_area:IDFM:71088,line:IDFM:C01376,6
+stop_area:IDFM:71091,line:IDFM:C01382,12
+stop_area:IDFM:71092,line:IDFM:C01375,5
+stop_area:IDFM:71100,line:IDFM:C01377,7
+stop_area:IDFM:71106,line:IDFM:C01743,B
+stop_area:IDFM:71108,line:IDFM:C01376,6
+stop_area:IDFM:71113,line:IDFM:C01382,12
+stop_area:IDFM:71117,line:IDFM:C01374,4
+stop_area:IDFM:71124,line:IDFM:C01379,9
+stop_area:IDFM:71125,line:IDFM:C01376,6
+stop_area:IDFM:71125,line:IDFM:C01382,12
+stop_area:IDFM:71132,line:IDFM:C01378,8
+stop_area:IDFM:71133,line:IDFM:C01377,7
+stop_area:IDFM:71135,line:IDFM:C01375,5
+stop_area:IDFM:71135,line:IDFM:C01380,10
+stop_area:IDFM:71135,line:IDFM:C01727,C
+stop_area:IDFM:71135,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:71137,line:IDFM:C01378,8
+stop_area:IDFM:71138,line:IDFM:C01382,12
+stop_area:IDFM:71139,line:IDFM:C01374,4
+stop_area:IDFM:71139,line:IDFM:C01376,6
+stop_area:IDFM:71139,line:IDFM:C01382,12
+stop_area:IDFM:71139,line:IDFM:C01383,13
+stop_area:IDFM:71139,line:IDFM:C01736,N
+stop_area:IDFM:71139,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:71139,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:71141,line:IDFM:C01380,10
+stop_area:IDFM:71144,line:IDFM:C01376,6
+stop_area:IDFM:71147,line:IDFM:C01380,10
+stop_area:IDFM:71148,line:IDFM:C01377,7
+stop_area:IDFM:71148,line:IDFM:C01380,10
+stop_area:IDFM:71150,line:IDFM:C01380,10
+stop_area:IDFM:71150,line:IDFM:C01727,C
+stop_area:IDFM:71153,line:IDFM:C01380,10
+stop_area:IDFM:71156,line:IDFM:C01380,10
+stop_area:IDFM:71157,line:IDFM:C01380,10
+stop_area:IDFM:71158,line:IDFM:C01380,10
+stop_area:IDFM:71159,line:IDFM:C01380,10
+stop_area:IDFM:71159,line:IDFM:C01383,13
+stop_area:IDFM:71161,line:IDFM:C01743,B
+stop_area:IDFM:71162,line:IDFM:C01380,10
+stop_area:IDFM:71166,line:IDFM:C01380,10
+stop_area:IDFM:71167,line:IDFM:C01376,6
+stop_area:IDFM:71169,line:IDFM:C01380,10
+stop_area:IDFM:71170,line:IDFM:C01380,10
+stop_area:IDFM:71184,line:IDFM:C01374,4
+stop_area:IDFM:71190,line:IDFM:C01380,10
+stop_area:IDFM:71197,line:IDFM:C01376,6
+stop_area:IDFM:71199,line:IDFM:C01376,6
+stop_area:IDFM:71199,line:IDFM:C01378,8
+stop_area:IDFM:71199,line:IDFM:C01380,10
+stop_area:IDFM:71201,line:IDFM:C01377,7
+stop_area:IDFM:71202,line:IDFM:C01374,4
+stop_area:IDFM:71203,line:IDFM:C01380,10
+stop_area:IDFM:71203,line:IDFM:C01382,12
+stop_area:IDFM:71204,line:IDFM:C01383,13
+stop_area:IDFM:71206,line:IDFM:C01379,9
+stop_area:IDFM:71206,line:IDFM:C01380,10
+stop_area:IDFM:71212,line:IDFM:C01727,C
+stop_area:IDFM:71216,line:IDFM:C01374,4
+stop_area:IDFM:71217,line:IDFM:C01377,7
+stop_area:IDFM:71222,line:IDFM:C01371,1
+stop_area:IDFM:71223,line:IDFM:C01374,4
+stop_area:IDFM:71224,line:IDFM:C01378,8
+stop_area:IDFM:71227,line:IDFM:C01382,12
+stop_area:IDFM:71229,line:IDFM:C01727,C
+stop_area:IDFM:71232,line:IDFM:C01383,13
+stop_area:IDFM:71237,line:IDFM:C01376,6
+stop_area:IDFM:71242,line:IDFM:C01378,8
+stop_area:IDFM:71243,line:IDFM:C01379,9
+stop_area:IDFM:71253,line:IDFM:C01377,7
+stop_area:IDFM:71264,line:IDFM:C01371,1
+stop_area:IDFM:71264,line:IDFM:C01374,4
+stop_area:IDFM:71264,line:IDFM:C01377,7
+stop_area:IDFM:71264,line:IDFM:C01381,11
+stop_area:IDFM:71264,line:IDFM:C01384,14
+stop_area:IDFM:71269,line:IDFM:C01727,C
+stop_area:IDFM:71270,line:IDFM:C01382,12
+stop_area:IDFM:71273,line:IDFM:C01381,11
+stop_area:IDFM:71274,line:IDFM:C01378,8
+stop_area:IDFM:71274,line:IDFM:C01383,13
+stop_area:IDFM:71274,line:IDFM:C01727,C
+stop_area:IDFM:71277,line:IDFM:C01378,8
+stop_area:IDFM:71284,line:IDFM:C01371,1
+stop_area:IDFM:71285,line:IDFM:C01376,6
+stop_area:IDFM:71285,line:IDFM:C01379,9
+stop_area:IDFM:71286,line:IDFM:C01727,C
+stop_area:IDFM:71290,line:IDFM:C01379,9
+stop_area:IDFM:71292,line:IDFM:C01379,9
+stop_area:IDFM:71293,line:IDFM:C01373,3
+stop_area:IDFM:71293,line:IDFM:C01381,11
+stop_area:IDFM:71294,line:IDFM:C01379,9
+stop_area:IDFM:71296,line:IDFM:C01373,3
+stop_area:IDFM:71297,line:IDFM:C01371,1
+stop_area:IDFM:71297,line:IDFM:C01377,7
+stop_area:IDFM:71298,line:IDFM:C01371,1
+stop_area:IDFM:71298,line:IDFM:C01378,8
+stop_area:IDFM:71298,line:IDFM:C01382,12
+stop_area:IDFM:71301,line:IDFM:C01376,6
+stop_area:IDFM:71305,line:IDFM:C01371,1
+stop_area:IDFM:71305,line:IDFM:C01383,13
+stop_area:IDFM:71311,line:IDFM:C01373,3
+stop_area:IDFM:71311,line:IDFM:C01375,5
+stop_area:IDFM:71311,line:IDFM:C01378,8
+stop_area:IDFM:71311,line:IDFM:C01379,9
+stop_area:IDFM:71311,line:IDFM:C01381,11
+stop_area:IDFM:71313,line:IDFM:C01373,3
+stop_area:IDFM:71315,line:IDFM:C01372,2
+stop_area:IDFM:71318,line:IDFM:C01371,1
+stop_area:IDFM:71318,line:IDFM:C01379,9
+stop_area:IDFM:71320,line:IDFM:C01378,8
+stop_area:IDFM:71320,line:IDFM:C01379,9
+stop_area:IDFM:71321,line:IDFM:C01727,C
+stop_area:IDFM:71322,line:IDFM:C01375,5
+stop_area:IDFM:71324,line:IDFM:C01378,8
+stop_area:IDFM:71324,line:IDFM:C01382,12
+stop_area:IDFM:71324,line:IDFM:C01384,14
+stop_area:IDFM:71326,line:IDFM:C01378,8
+stop_area:IDFM:71326,line:IDFM:C01379,9
+stop_area:IDFM:71328,line:IDFM:C01371,1
+stop_area:IDFM:71330,line:IDFM:C01378,8
+stop_area:IDFM:71330,line:IDFM:C01379,9
+stop_area:IDFM:71333,line:IDFM:C01374,4
+stop_area:IDFM:71334,line:IDFM:C01379,9
+stop_area:IDFM:71337,line:IDFM:C01373,3
+stop_area:IDFM:71337,line:IDFM:C01377,7
+stop_area:IDFM:71337,line:IDFM:C01378,8
+stop_area:IDFM:71346,line:IDFM:C01379,9
+stop_area:IDFM:71346,line:IDFM:C01383,13
+stop_area:IDFM:71347,line:IDFM:C01371,1
+stop_area:IDFM:71347,line:IDFM:C01372,2
+stop_area:IDFM:71347,line:IDFM:C01376,6
+stop_area:IDFM:71347,line:IDFM:C01742,A
+stop_area:IDFM:71348,line:IDFM:C01371,1
+stop_area:IDFM:71350,line:IDFM:C01382,12
+stop_area:IDFM:71351,line:IDFM:C01377,7
+stop_area:IDFM:71355,line:IDFM:C01382,12
+stop_area:IDFM:71359,line:IDFM:C01374,4
+stop_area:IDFM:71359,line:IDFM:C01375,5
+stop_area:IDFM:71359,line:IDFM:C01377,7
+stop_area:IDFM:71359,line:IDFM:C01729,E
+stop_area:IDFM:71359,line:IDFM:C01730,P
+stop_area:IDFM:71359,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:71363,line:IDFM:C01377,7
+stop_area:IDFM:71366,line:IDFM:C01382,12
+stop_area:IDFM:71367,line:IDFM:C01372,2
+stop_area:IDFM:71370,line:IDFM:C01373,3
+stop_area:IDFM:71370,line:IDFM:C01382,12
+stop_area:IDFM:71370,line:IDFM:C01383,13
+stop_area:IDFM:71370,line:IDFM:C01384,14
+stop_area:IDFM:71370,line:IDFM:C01739,J
+stop_area:IDFM:71370,line:IDFM:C01740,L
+stop_area:IDFM:71370,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:71370,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:71376,line:IDFM:C01372,2
+stop_area:IDFM:71379,line:IDFM:C01371,1
+stop_area:IDFM:71379,line:IDFM:C01679,T3b
+stop_area:IDFM:71379,line:IDFM:C01727,C
+stop_area:IDFM:71379,line:IDFM:C01729,E
+stop_area:IDFM:71382,line:IDFM:C01383,13
+stop_area:IDFM:71397,line:IDFM:C01679,T3b
+stop_area:IDFM:71403,line:IDFM:C01372,2
+stop_area:IDFM:71403,line:IDFM:C01373,3
+stop_area:IDFM:71407,line:IDFM:C01377,7
+stop_area:IDFM:71407,line:IDFM:C01387,7B
+stop_area:IDFM:71408,line:IDFM:C01372,2
+stop_area:IDFM:71409,line:IDFM:C01372,2
+stop_area:IDFM:71409,line:IDFM:C01382,12
+stop_area:IDFM:71410,line:IDFM:C01374,4
+stop_area:IDFM:71410,line:IDFM:C01375,5
+stop_area:IDFM:71410,line:IDFM:C01728,D
+stop_area:IDFM:71410,line:IDFM:C01737,H
+stop_area:IDFM:71410,line:IDFM:C01738,K
+stop_area:IDFM:71410,line:IDFM:C01743,B
+stop_area:IDFM:71410,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:71410,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:71416,line:IDFM:C01373,3
+stop_area:IDFM:71419,line:IDFM:C01372,2
+stop_area:IDFM:71420,line:IDFM:C01372,2
+stop_area:IDFM:71422,line:IDFM:C01390,T2
+stop_area:IDFM:71422,line:IDFM:C01740,L
+stop_area:IDFM:71422,line:IDFM:C01741,U
+stop_area:IDFM:71423,line:IDFM:C01373,3
+stop_area:IDFM:71426,line:IDFM:C01372,2
+stop_area:IDFM:71426,line:IDFM:C01374,4
+stop_area:IDFM:71432,line:IDFM:C01382,12
+stop_area:IDFM:71434,line:IDFM:C01372,2
+stop_area:IDFM:71435,line:IDFM:C01372,2
+stop_area:IDFM:71435,line:IDFM:C01383,13
+stop_area:IDFM:71442,line:IDFM:C01371,1
+stop_area:IDFM:71450,line:IDFM:C01373,3
+stop_area:IDFM:71450,line:IDFM:C01679,T3b
+stop_area:IDFM:71453,line:IDFM:C01373,3
+stop_area:IDFM:71453,line:IDFM:C01727,C
+stop_area:IDFM:71469,line:IDFM:C01374,4
+stop_area:IDFM:71470,line:IDFM:C01679,T3b
+stop_area:IDFM:71474,line:IDFM:C01383,13
+stop_area:IDFM:71475,line:IDFM:C01384,14
+stop_area:IDFM:71475,line:IDFM:C01739,J
+stop_area:IDFM:71475,line:IDFM:C01740,L
+stop_area:IDFM:71485,line:IDFM:C01371,1
+stop_area:IDFM:71492,line:IDFM:C01382,12
+stop_area:IDFM:71505,line:IDFM:C01679,T3b
+stop_area:IDFM:71510,line:IDFM:C01382,12
+stop_area:IDFM:71511,line:IDFM:C01374,4
+stop_area:IDFM:71511,line:IDFM:C01382,12
+stop_area:IDFM:71517,line:IDFM:C01371,1
+stop_area:IDFM:71517,line:IDFM:C01390,T2
+stop_area:IDFM:71517,line:IDFM:C01729,E
+stop_area:IDFM:71517,line:IDFM:C01740,L
+stop_area:IDFM:71517,line:IDFM:C01741,U
+stop_area:IDFM:71517,line:IDFM:C01742,A
+stop_area:IDFM:71519,line:IDFM:C01373,3
+stop_area:IDFM:71521,line:IDFM:C01382,12
+stop_area:IDFM:71528,line:IDFM:C01383,13
+stop_area:IDFM:71545,line:IDFM:C01383,13
+stop_area:IDFM:71545,line:IDFM:C01384,14
+stop_area:IDFM:71545,line:IDFM:C01679,T3b
+stop_area:IDFM:71545,line:IDFM:C01727,C
+stop_area:IDFM:71556,line:IDFM:C01374,4
+stop_area:IDFM:71557,line:IDFM:C01384,14
+stop_area:IDFM:71558,line:IDFM:C01378,8
+stop_area:IDFM:71570,line:IDFM:C01391,T3a
+stop_area:IDFM:71572,line:IDFM:C01384,14
+stop_area:IDFM:71572,line:IDFM:C01727,C
+stop_area:IDFM:71572,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:71576,line:IDFM:C01384,14
+stop_area:IDFM:71579,line:IDFM:C01378,8
+stop_area:IDFM:71579,line:IDFM:C01391,T3a
+stop_area:IDFM:71590,line:IDFM:C01742,A
+stop_area:IDFM:71591,line:IDFM:C01378,8
+stop_area:IDFM:71591,line:IDFM:C01391,T3a
+stop_area:IDFM:71595,line:IDFM:C01378,8
+stop_area:IDFM:71597,line:IDFM:C01376,6
+stop_area:IDFM:71606,line:IDFM:C01376,6
+stop_area:IDFM:71607,line:IDFM:C01376,6
+stop_area:IDFM:71607,line:IDFM:C01384,14
+stop_area:IDFM:71607,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:71607,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:71607,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:71609,line:IDFM:C01729,E
+stop_area:IDFM:71609,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:71612,line:IDFM:C01391,T3a
+stop_area:IDFM:71614,line:IDFM:C01376,6
+stop_area:IDFM:71614,line:IDFM:C01378,8
+stop_area:IDFM:71630,line:IDFM:C01742,A
+stop_area:IDFM:71631,line:IDFM:C01378,8
+stop_area:IDFM:71632,line:IDFM:C01391,T3a
+stop_area:IDFM:71634,line:IDFM:C01371,1
+stop_area:IDFM:71637,line:IDFM:C01375,5
+stop_area:IDFM:71639,line:IDFM:C01376,6
+stop_area:IDFM:71647,line:IDFM:C01371,1
+stop_area:IDFM:71650,line:IDFM:C01371,1
+stop_area:IDFM:71651,line:IDFM:C01742,A
+stop_area:IDFM:71654,line:IDFM:C01371,1
+stop_area:IDFM:71654,line:IDFM:C01378,8
+stop_area:IDFM:71663,line:IDFM:C01371,1
+stop_area:IDFM:71663,line:IDFM:C01391,T3a
+stop_area:IDFM:71663,line:IDFM:C01679,T3b
+stop_area:IDFM:71673,line:IDFM:C01371,1
+stop_area:IDFM:71673,line:IDFM:C01372,2
+stop_area:IDFM:71673,line:IDFM:C01376,6
+stop_area:IDFM:71673,line:IDFM:C01379,9
+stop_area:IDFM:71673,line:IDFM:C01742,A
+stop_area:IDFM:71693,line:IDFM:C01378,8
+stop_area:IDFM:71694,line:IDFM:C01379,9
+stop_area:IDFM:71697,line:IDFM:C01372,2
+stop_area:IDFM:71703,line:IDFM:C01379,9
+stop_area:IDFM:71710,line:IDFM:C01379,9
+stop_area:IDFM:71710,line:IDFM:C01679,T3b
+stop_area:IDFM:71718,line:IDFM:C01729,E
+stop_area:IDFM:71718,line:IDFM:C01742,A
+stop_area:IDFM:71718,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:71725,line:IDFM:C01379,9
+stop_area:IDFM:71728,line:IDFM:C01372,2
+stop_area:IDFM:71750,line:IDFM:C01379,9
+stop_area:IDFM:71751,line:IDFM:C01372,2
+stop_area:IDFM:71756,line:IDFM:C01379,9
+stop_area:IDFM:71777,line:IDFM:C01378,8
+stop_area:IDFM:71781,line:IDFM:C01379,9
+stop_area:IDFM:71785,line:IDFM:C01379,9
+stop_area:IDFM:71787,line:IDFM:C01372,2
+stop_area:IDFM:71787,line:IDFM:C01373,3
+stop_area:IDFM:71795,line:IDFM:C01373,3
+stop_area:IDFM:71799,line:IDFM:C01373,3
+stop_area:IDFM:71799,line:IDFM:C01679,T3b
+stop_area:IDFM:71801,line:IDFM:C01373,3
+stop_area:IDFM:71803,line:IDFM:C01375,5
+stop_area:IDFM:71803,line:IDFM:C01379,9
+stop_area:IDFM:71808,line:IDFM:C01373,3
+stop_area:IDFM:71808,line:IDFM:C01386,3B
+stop_area:IDFM:71815,line:IDFM:C01372,2
+stop_area:IDFM:71817,line:IDFM:C01373,3
+stop_area:IDFM:71824,line:IDFM:C01679,T3b
+stop_area:IDFM:71828,line:IDFM:C01386,3B
+stop_area:IDFM:71834,line:IDFM:C01372,2
+stop_area:IDFM:71840,line:IDFM:C01381,11
+stop_area:IDFM:71853,line:IDFM:C01372,2
+stop_area:IDFM:71853,line:IDFM:C01381,11
+stop_area:IDFM:71860,line:IDFM:C01386,3B
+stop_area:IDFM:71864,line:IDFM:C01381,11
+stop_area:IDFM:71868,line:IDFM:C01381,11
+stop_area:IDFM:71870,line:IDFM:C01381,11
+stop_area:IDFM:71885,line:IDFM:C01381,11
+stop_area:IDFM:71885,line:IDFM:C01387,7B
+stop_area:IDFM:71889,line:IDFM:C01381,11
+stop_area:IDFM:71889,line:IDFM:C01386,3B
+stop_area:IDFM:71889,line:IDFM:C01679,T3b
+stop_area:IDFM:71893,line:IDFM:C01372,2
+stop_area:IDFM:71897,line:IDFM:C01381,11
+stop_area:IDFM:71900,line:IDFM:C01387,7B
+stop_area:IDFM:71906,line:IDFM:C01387,7B
+stop_area:IDFM:71909,line:IDFM:C01381,11
+stop_area:IDFM:71911,line:IDFM:C01387,7B
+stop_area:IDFM:71914,line:IDFM:C01679,T3b
+stop_area:IDFM:71920,line:IDFM:C01387,7B
+stop_area:IDFM:71930,line:IDFM:C01387,7B
+stop_area:IDFM:71935,line:IDFM:C01729,E
+stop_area:IDFM:71935,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:71940,line:IDFM:C01372,2
+stop_area:IDFM:71940,line:IDFM:C01375,5
+stop_area:IDFM:71940,line:IDFM:C01387,7B
+stop_area:IDFM:71947,line:IDFM:C01381,11
+stop_area:IDFM:71957,line:IDFM:C01375,5
+stop_area:IDFM:71961,line:IDFM:C01372,2
+stop_area:IDFM:71961,line:IDFM:C01375,5
+stop_area:IDFM:71961,line:IDFM:C01377,7
+stop_area:IDFM:71972,line:IDFM:C01375,5
+stop_area:IDFM:71977,line:IDFM:C01377,7
+stop_area:IDFM:71989,line:IDFM:C01375,5
+stop_area:IDFM:71989,line:IDFM:C01679,T3b
+stop_area:IDFM:72004,line:IDFM:C01375,5
+stop_area:IDFM:72013,line:IDFM:C01377,7
+stop_area:IDFM:72024,line:IDFM:C01375,5
+stop_area:IDFM:72028,line:IDFM:C01843,T4
+stop_area:IDFM:72031,line:IDFM:C01377,7
+stop_area:IDFM:72033,line:IDFM:C01843,T4
+stop_area:IDFM:72037,line:IDFM:C01729,E
+stop_area:IDFM:72037,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:72037,line:IDFM:C01843,T4
+stop_area:IDFM:72039,line:IDFM:C01375,5
+stop_area:IDFM:72041,line:IDFM:C01389,T1
+stop_area:IDFM:72041,line:IDFM:C01729,E
+stop_area:IDFM:72041,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:72052,line:IDFM:C01679,T3b
+stop_area:IDFM:72057,line:IDFM:C01373,3
+stop_area:IDFM:72061,line:IDFM:C01679,T3b
+stop_area:IDFM:72063,line:IDFM:C01390,T2
+stop_area:IDFM:72064,line:IDFM:C01382,12
+stop_area:IDFM:72064,line:IDFM:C01679,T3b
+stop_area:IDFM:72066,line:IDFM:C01679,T3b
+stop_area:IDFM:72073,line:IDFM:C01739,J
+stop_area:IDFM:72073,line:IDFM:C01740,L
+stop_area:IDFM:72078,line:IDFM:C01383,13
+stop_area:IDFM:72078,line:IDFM:C01679,T3b
+stop_area:IDFM:72081,line:IDFM:C01679,T3b
+stop_area:IDFM:72099,line:IDFM:C01390,T2
+stop_area:IDFM:72118,line:IDFM:C01383,13
+stop_area:IDFM:72124,line:IDFM:C01740,L
+stop_area:IDFM:72126,line:IDFM:C01384,14
+stop_area:IDFM:72126,line:IDFM:C01727,C
+stop_area:IDFM:72128,line:IDFM:C01383,13
+stop_area:IDFM:72132,line:IDFM:C01739,J
+stop_area:IDFM:72132,line:IDFM:C01740,L
+stop_area:IDFM:72132,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:72132,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:72137,line:IDFM:C01390,T2
+stop_area:IDFM:72148,line:IDFM:C01739,J
+stop_area:IDFM:72148,line:IDFM:C01740,L
+stop_area:IDFM:72148,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:72148,line:IDFM:C02375,TER Normandie
+stop_area:IDFM:72168,line:IDFM:C01383,13
+stop_area:IDFM:72168,line:IDFM:C01384,14
+stop_area:IDFM:72177,line:IDFM:C01740,L
+stop_area:IDFM:72179,line:IDFM:C01739,J
+stop_area:IDFM:72203,line:IDFM:C01383,13
+stop_area:IDFM:72206,line:IDFM:C01728,D
+stop_area:IDFM:72211,line:IDFM:C01743,B
+stop_area:IDFM:72211,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:72217,line:IDFM:C01383,13
+stop_area:IDFM:72225,line:IDFM:C01727,C
+stop_area:IDFM:72240,line:IDFM:C01383,13
+stop_area:IDFM:72244,line:IDFM:C01739,J
+stop_area:IDFM:72285,line:IDFM:C01383,13
+stop_area:IDFM:72285,line:IDFM:C01795,T8
+stop_area:IDFM:72286,line:IDFM:C01383,13
+stop_area:IDFM:72287,line:IDFM:C01739,J
+stop_area:IDFM:72292,line:IDFM:C01795,T8
+stop_area:IDFM:72303,line:IDFM:C01727,C
+stop_area:IDFM:72322,line:IDFM:C01389,T1
+stop_area:IDFM:72323,line:IDFM:C01389,T1
+stop_area:IDFM:72323,line:IDFM:C01728,D
+stop_area:IDFM:72323,line:IDFM:C01737,H
+stop_area:IDFM:72323,line:IDFM:C01746,TER Hauts-de-France
+stop_area:IDFM:72323,line:IDFM:C01795,T8
+stop_area:IDFM:72323,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:72326,line:IDFM:C01383,13
+stop_area:IDFM:72326,line:IDFM:C01389,T1
+stop_area:IDFM:72327,line:IDFM:C01389,T1
+stop_area:IDFM:72333,line:IDFM:C01389,T1
+stop_area:IDFM:72333,line:IDFM:C01684,T5
+stop_area:IDFM:72335,line:IDFM:C01795,T8
+stop_area:IDFM:72355,line:IDFM:C01684,T5
+stop_area:IDFM:72358,line:IDFM:C01383,13
+stop_area:IDFM:72364,line:IDFM:C01795,T8
+stop_area:IDFM:72365,line:IDFM:C01684,T5
+stop_area:IDFM:72366,line:IDFM:C01795,T8
+stop_area:IDFM:72367,line:IDFM:C01795,T8
+stop_area:IDFM:72371,line:IDFM:C01684,T5
+stop_area:IDFM:72372,line:IDFM:C01795,T8
+stop_area:IDFM:72376,line:IDFM:C01795,T8
+stop_area:IDFM:72378,line:IDFM:C01795,T8
+stop_area:IDFM:72379,line:IDFM:C01795,T8
+stop_area:IDFM:72381,line:IDFM:C01795,T8
+stop_area:IDFM:72382,line:IDFM:C01795,T8
+stop_area:IDFM:72383,line:IDFM:C01727,C
+stop_area:IDFM:72383,line:IDFM:C01795,T8
+stop_area:IDFM:72383,line:IDFM:C01999,T11
+stop_area:IDFM:72387,line:IDFM:C01795,T8
+stop_area:IDFM:72396,line:IDFM:C01795,T8
+stop_area:IDFM:72396,line:IDFM:C01999,T11
+stop_area:IDFM:72397,line:IDFM:C01684,T5
+stop_area:IDFM:72408,line:IDFM:C01684,T5
+stop_area:IDFM:72414,line:IDFM:C01684,T5
+stop_area:IDFM:72421,line:IDFM:C01729,E
+stop_area:IDFM:72421,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:72424,line:IDFM:C01679,T3b
+stop_area:IDFM:72430,line:IDFM:C01377,7
+stop_area:IDFM:72430,line:IDFM:C01679,T3b
+stop_area:IDFM:72434,line:IDFM:C01679,T3b
+stop_area:IDFM:72438,line:IDFM:C01389,T1
+stop_area:IDFM:72460,line:IDFM:C01377,7
+stop_area:IDFM:72472,line:IDFM:C01389,T1
+stop_area:IDFM:72477,line:IDFM:C01389,T1
+stop_area:IDFM:72478,line:IDFM:C01389,T1
+stop_area:IDFM:72479,line:IDFM:C01389,T1
+stop_area:IDFM:72486,line:IDFM:C01375,5
+stop_area:IDFM:72486,line:IDFM:C01389,T1
+stop_area:IDFM:72490,line:IDFM:C01389,T1
+stop_area:IDFM:72491,line:IDFM:C01382,12
+stop_area:IDFM:72517,line:IDFM:C01389,T1
+stop_area:IDFM:72524,line:IDFM:C01382,12
+stop_area:IDFM:72526,line:IDFM:C01389,T1
+stop_area:IDFM:72534,line:IDFM:C01389,T1
+stop_area:IDFM:72549,line:IDFM:C01389,T1
+stop_area:IDFM:72553,line:IDFM:C01389,T1
+stop_area:IDFM:72598,line:IDFM:C01743,B
+stop_area:IDFM:72598,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:72622,line:IDFM:C01389,T1
+stop_area:IDFM:72637,line:IDFM:C01389,T1
+stop_area:IDFM:72641,line:IDFM:C01743,B
+stop_area:IDFM:72641,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:72641,line:IDFM:C01999,T11
+stop_area:IDFM:72646,line:IDFM:C01738,K
+stop_area:IDFM:72646,line:IDFM:C01743,B
+stop_area:IDFM:72646,line:IDFM:C01843,T4
+stop_area:IDFM:72646,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:72648,line:IDFM:C01743,B
+stop_area:IDFM:72648,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:72652,line:IDFM:C01743,B
+stop_area:IDFM:72652,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:72787,line:IDFM:C01728,D
+stop_area:IDFM:72787,line:IDFM:C01999,T11
+stop_area:IDFM:72796,line:IDFM:C01684,T5
+stop_area:IDFM:72881,line:IDFM:C01742,A
+stop_area:IDFM:72929,line:IDFM:C01742,A
+stop_area:IDFM:72998,line:IDFM:C01742,A
+stop_area:IDFM:73042,line:IDFM:C01742,A
+stop_area:IDFM:73096,line:IDFM:C01729,E
+stop_area:IDFM:73096,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:73097,line:IDFM:C01729,E
+stop_area:IDFM:73097,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:73098,line:IDFM:C01729,E
+stop_area:IDFM:73098,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:73163,line:IDFM:C01742,A
+stop_area:IDFM:73166,line:IDFM:C01742,A
+stop_area:IDFM:73190,line:IDFM:C01742,A
+stop_area:IDFM:73266,line:IDFM:C01729,E
+stop_area:IDFM:73266,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:73278,line:IDFM:C01729,E
+stop_area:IDFM:73278,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:73297,line:IDFM:C01729,E
+stop_area:IDFM:73297,line:IDFM:C01747,TER Grand-Est
+stop_area:IDFM:73312,line:IDFM:C01843,T4
+stop_area:IDFM:73329,line:IDFM:C01843,T4
+stop_area:IDFM:73334,line:IDFM:C01843,T4
+stop_area:IDFM:73350,line:IDFM:C01843,T4
+stop_area:IDFM:73354,line:IDFM:C01843,T4
+stop_area:IDFM:73360,line:IDFM:C01843,T4
+stop_area:IDFM:73362,line:IDFM:C01843,T4
+stop_area:IDFM:73364,line:IDFM:C01843,T4
+stop_area:IDFM:73411,line:IDFM:C01843,T4
+stop_area:IDFM:73439,line:IDFM:C01743,B
+stop_area:IDFM:73439,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:73482,line:IDFM:C01743,B
+stop_area:IDFM:73482,line:IDFM:C01863,TER Hauts-de-France
+stop_area:IDFM:73491,line:IDFM:C01743,B
+stop_area:IDFM:73547,line:IDFM:C01743,B
+stop_area:IDFM:73568,line:IDFM:C01743,B
+stop_area:IDFM:73595,line:IDFM:C00563,CDG VAL
+stop_area:IDFM:73596,line:IDFM:C00563,CDG VAL
+stop_area:IDFM:73596,line:IDFM:C01743,B
+stop_area:IDFM:73602,line:IDFM:C02344,T13
+stop_area:IDFM:73603,line:IDFM:C01740,L
+stop_area:IDFM:73604,line:IDFM:C01739,J
+stop_area:IDFM:73604,line:IDFM:C01740,L
+stop_area:IDFM:73604,line:IDFM:C01742,A
+stop_area:IDFM:73605,line:IDFM:C01739,J
+stop_area:IDFM:73605,line:IDFM:C01740,L
+stop_area:IDFM:73605,line:IDFM:C01742,A
+stop_area:IDFM:73612,line:IDFM:C01390,T2
+stop_area:IDFM:73613,line:IDFM:C01390,T2
+stop_area:IDFM:73614,line:IDFM:C01740,L
+stop_area:IDFM:73617,line:IDFM:C01373,3
+stop_area:IDFM:73618,line:IDFM:C01374,4
+stop_area:IDFM:73618,line:IDFM:C01380,10
+stop_area:IDFM:73619,line:IDFM:C01380,10
+stop_area:IDFM:73620,line:IDFM:C01374,4
+stop_area:IDFM:73620,line:IDFM:C01727,C
+stop_area:IDFM:73620,line:IDFM:C01743,B
+stop_area:IDFM:73621,line:IDFM:C01375,5
+stop_area:IDFM:73622,line:IDFM:C01378,8
+stop_area:IDFM:73623,line:IDFM:C01391,T3a
+stop_area:IDFM:73624,line:IDFM:C01728,D
+stop_area:IDFM:73624,line:IDFM:C01731,R
+stop_area:IDFM:73624,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:73624,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:73624,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:73625,line:IDFM:C01728,D
+stop_area:IDFM:73625,line:IDFM:C01731,R
+stop_area:IDFM:73625,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:73625,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:73625,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:73626,line:IDFM:C01371,1
+stop_area:IDFM:73626,line:IDFM:C01384,14
+stop_area:IDFM:73626,line:IDFM:C01728,D
+stop_area:IDFM:73626,line:IDFM:C01731,R
+stop_area:IDFM:73626,line:IDFM:C01742,A
+stop_area:IDFM:73626,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+stop_area:IDFM:73627,line:IDFM:C01728,D
+stop_area:IDFM:73627,line:IDFM:C01731,R
+stop_area:IDFM:73630,line:IDFM:C01371,1
+stop_area:IDFM:73633,line:IDFM:C01374,4
+stop_area:IDFM:73633,line:IDFM:C01378,8
+stop_area:IDFM:73633,line:IDFM:C01379,9
+stop_area:IDFM:73634,line:IDFM:C01373,3
+stop_area:IDFM:73635,line:IDFM:C01373,3
+stop_area:IDFM:73636,line:IDFM:C01373,3
+stop_area:IDFM:73636,line:IDFM:C01374,4
+stop_area:IDFM:73639,line:IDFM:C01380,10
+stop_area:IDFM:73640,line:IDFM:C01382,12
+stop_area:IDFM:73641,line:IDFM:C01382,12
+stop_area:IDFM:73642,line:IDFM:C01382,12
+stop_area:IDFM:73647,line:IDFM:C01379,9
+stop_area:IDFM:73648,line:IDFM:C01375,5
+stop_area:IDFM:73650,line:IDFM:C01376,6
+stop_area:IDFM:73651,line:IDFM:C01376,6
+stop_area:IDFM:73653,line:IDFM:C01374,4
+stop_area:IDFM:73654,line:IDFM:C01390,T2
+stop_area:IDFM:73656,line:IDFM:C01376,6
+stop_area:IDFM:73657,line:IDFM:C01379,9
+stop_area:IDFM:73658,line:IDFM:C01379,9
+stop_area:IDFM:73658,line:IDFM:C01380,10
+stop_area:IDFM:73661,line:IDFM:C01383,13
+stop_area:IDFM:73667,line:IDFM:C01373,3
+stop_area:IDFM:73669,line:IDFM:C01679,T3b
+stop_area:IDFM:73671,line:IDFM:C01372,2
+stop_area:IDFM:73675,line:IDFM:C01383,13
+stop_area:IDFM:73688,line:IDFM:C01729,E
+stop_area:IDFM:73689,line:IDFM:C01377,7
+stop_area:IDFM:73689,line:IDFM:C01379,9
+stop_area:IDFM:73690,line:IDFM:C01379,9
+stop_area:IDFM:73692,line:IDFM:C01389,T1
+stop_area:IDFM:73693,line:IDFM:C01389,T1
+stop_area:IDFM:73695,line:IDFM:C01377,7
+stop_area:IDFM:73696,line:IDFM:C01377,7
+stop_area:IDFM:73696,line:IDFM:C01389,T1
+stop_area:IDFM:73697,line:IDFM:C01389,T1
+stop_area:IDFM:73699,line:IDFM:C00563,CDG VAL
+stop_area:IDFM:73699,line:IDFM:C01743,B
+stop_area:IDFM:73709,line:IDFM:C01843,T4
+stop_area:IDFM:73718,line:IDFM:C01736,N
+stop_area:IDFM:73718,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:73718,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:73721,line:IDFM:C01727,C
+stop_area:IDFM:73731,line:IDFM:C01727,C
+stop_area:IDFM:73731,line:IDFM:C01736,N
+stop_area:IDFM:73731,line:IDFM:C01741,U
+stop_area:IDFM:73731,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:73731,line:IDFM:C02344,T13
+stop_area:IDFM:73731,line:IDFM:C02370,TER Normandie
+stop_area:IDFM:73749,line:IDFM:C01740,L
+stop_area:IDFM:73749,line:IDFM:C01741,U
+stop_area:IDFM:73753,line:IDFM:C01384,14
+stop_area:IDFM:73753,line:IDFM:C01774,T7
+stop_area:IDFM:73764,line:IDFM:C02528,T10
+stop_area:IDFM:73766,line:IDFM:C01383,13
+stop_area:IDFM:73787,line:IDFM:C01389,T1
+stop_area:IDFM:73788,line:IDFM:C01377,7
+stop_area:IDFM:73788,line:IDFM:C01384,14
+stop_area:IDFM:73794,line:IDFM:C01374,4
+stop_area:IDFM:73798,line:IDFM:C01679,T3b
+stop_area:IDFM:73798,line:IDFM:C01729,E
+stop_area:IDFM:73799,line:IDFM:C01679,T3b
+stop_area:IDFM:73800,line:IDFM:C01679,T3b
+stop_area:IDFM:73801,line:IDFM:C01679,T3b
+stop_area:IDFM:73802,line:IDFM:C01679,T3b
+stop_area:IDFM:73844,line:IDFM:C01727,C
+stop_area:IDFM:73848,line:IDFM:C01385,FUNICULAIRE
+stop_area:IDFM:73849,line:IDFM:C01385,FUNICULAIRE
+stop_area:IDFM:73918,line:IDFM:C01794,T6
+stop_area:IDFM:73921,line:IDFM:C01684,T5
+stop_area:IDFM:73922,line:IDFM:C01684,T5
+stop_area:IDFM:73923,line:IDFM:C01684,T5
+stop_area:IDFM:74001,line:IDFM:C01378,8
+stop_area:IDFM:74002,line:IDFM:C01391,T3a
+stop_area:IDFM:74002,line:IDFM:C01727,C
+stop_area:IDFM:74008,line:IDFM:C01774,T7
+stop_area:IDFM:74009,line:IDFM:C01774,T7
+stop_area:IDFM:74041,line:IDFM:C01382,12
+stop_area:IDFM:74077,line:IDFM:C01731,R
+stop_area:IDFM:74077,line:IDFM:C02368,TER Centre - Val de Loire
+stop_area:IDFM:74103,line:IDFM:C02666,C1
+stop_area:IDFM:74127,line:IDFM:C01739,J
+stop_area:IDFM:74127,line:IDFM:C01748,TER Normandie
+stop_area:IDFM:74138,line:IDFM:C01857,TER Centre - Val-de-Loire
+stop_area:IDFM:74162,line:IDFM:C00563,CDG VAL
+stop_area:IDFM:74265,line:IDFM:C01743,B
+stop_area:IDFM:74348,line:IDFM:C01739,J
+stop_area:IDFM:74349,line:IDFM:C01744,TER Centre - Val de Loire
+stop_area:IDFM:74368,line:IDFM:C01795,T8

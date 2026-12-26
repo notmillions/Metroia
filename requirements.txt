@@ -1,0 +1,11 @@
+requests
+pandas
+python-dotenv
+streamlit
+scikit-learn
+joblib
+numpy
+statsmodels
+fastapi
+uvicorn
+prophet

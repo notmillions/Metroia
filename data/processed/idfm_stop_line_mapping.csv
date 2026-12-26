@@ -1,0 +1,1890 @@
+code_type,code_value,stop_area_id,match_source,navitia_line_id,navitia_line_name
+ID_REFA_LDA,411281,stop_area:IDFM:411281,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,411284,stop_area:IDFM:411284,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,412687,stop_area:IDFM:412687,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,412697,stop_area:IDFM:412697,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,412992,stop_area:IDFM:412992,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,415852,stop_area:IDFM:415852,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,415852,stop_area:IDFM:415852,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,422067,stop_area:IDFM:422067,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,422067,stop_area:IDFM:422067,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,422420,stop_area:IDFM:422420,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,422420,stop_area:IDFM:422420,source_multimodalStopPlace,line:IDFM:C01794,T6
+ID_REFA_LDA,422776,stop_area:IDFM:422776,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,422776,stop_area:IDFM:422776,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,424296,stop_area:IDFM:424296,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,424296,stop_area:IDFM:424296,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,424396,stop_area:IDFM:424396,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,424396,stop_area:IDFM:424396,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,425779,stop_area:IDFM:425779,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,426083,stop_area:IDFM:426083,source_multimodalStopPlace,line:IDFM:C01999,T11
+ID_REFA_LDA,426093,stop_area:IDFM:426093,source_multimodalStopPlace,line:IDFM:C01999,T11
+ID_REFA_LDA,426280,stop_area:IDFM:426280,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,426280,stop_area:IDFM:426280,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,426280,stop_area:IDFM:426280,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,427230,stop_area:IDFM:427230,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,461505,stop_area:IDFM:461505,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,461505,stop_area:IDFM:461505,source_multimodalStopPlace,line:IDFM:C01794,T6
+ID_REFA_LDA,462934,stop_area:IDFM:462934,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,462934,stop_area:IDFM:462934,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,463564,stop_area:IDFM:463564,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,463564,stop_area:IDFM:463564,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,463564,stop_area:IDFM:463564,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,463754,stop_area:IDFM:463754,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,463754,stop_area:IDFM:463754,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,463754,stop_area:IDFM:463754,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,463843,stop_area:IDFM:463843,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,463850,stop_area:IDFM:463850,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,463850,stop_area:IDFM:463850,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,463850,stop_area:IDFM:463850,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,473829,stop_area:IDFM:473829,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,474149,stop_area:IDFM:474149,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,474150,stop_area:IDFM:474150,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,474151,stop_area:IDFM:474151,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,474151,stop_area:IDFM:474151,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,474151,stop_area:IDFM:474151,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,474152,stop_area:IDFM:474152,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,474152,stop_area:IDFM:474152,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,478733,stop_area:IDFM:478733,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,478855,stop_area:IDFM:478855,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,478855,stop_area:IDFM:478855,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,478883,stop_area:IDFM:478883,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,478883,stop_area:IDFM:478883,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,478885,stop_area:IDFM:478885,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,478926,stop_area:IDFM:478926,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,479068,stop_area:IDFM:479068,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,479928,stop_area:IDFM:479928,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,482368,stop_area:IDFM:482368,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,482368,stop_area:IDFM:482368,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,483315,stop_area:IDFM:483315,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,59403,stop_area:IDFM:59403,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59420,stop_area:IDFM:59420,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,59429,stop_area:IDFM:59429,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59447,stop_area:IDFM:59447,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,59450,stop_area:IDFM:59450,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59470,stop_area:IDFM:59470,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,59531,stop_area:IDFM:59531,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59565,stop_area:IDFM:59565,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,59661,stop_area:IDFM:59661,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,59678,stop_area:IDFM:59678,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59678,stop_area:IDFM:59678,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59734,stop_area:IDFM:59734,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59734,stop_area:IDFM:59734,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59761,stop_area:IDFM:59761,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59761,stop_area:IDFM:59761,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59825,stop_area:IDFM:59825,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,59830,stop_area:IDFM:59830,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59830,stop_area:IDFM:59830,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59836,stop_area:IDFM:59836,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59836,stop_area:IDFM:59836,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59842,stop_area:IDFM:59842,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59842,stop_area:IDFM:59842,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59843,stop_area:IDFM:59843,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59882,stop_area:IDFM:59882,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59882,stop_area:IDFM:59882,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59940,stop_area:IDFM:59940,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59940,stop_area:IDFM:59940,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59948,stop_area:IDFM:59948,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,59948,stop_area:IDFM:59948,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,59953,stop_area:IDFM:59953,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,59953,stop_area:IDFM:59953,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,59984,stop_area:IDFM:59984,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60006,stop_area:IDFM:60006,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60006,stop_area:IDFM:60006,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,60028,stop_area:IDFM:60028,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,60028,stop_area:IDFM:60028,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,60052,stop_area:IDFM:60052,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,60052,stop_area:IDFM:60052,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,60072,stop_area:IDFM:60072,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,60072,stop_area:IDFM:60072,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,60084,stop_area:IDFM:60084,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60115,stop_area:IDFM:60115,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,60115,stop_area:IDFM:60115,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,60124,stop_area:IDFM:60124,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60124,stop_area:IDFM:60124,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,60247,stop_area:IDFM:60247,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,60247,stop_area:IDFM:60247,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,60309,stop_area:IDFM:60309,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60309,stop_area:IDFM:60309,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,60422,stop_area:IDFM:60422,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60450,stop_area:IDFM:60450,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60450,stop_area:IDFM:60450,source_multimodalStopPlace,line:IDFM:C02529,T12
+ID_REFA_LDA,60454,stop_area:IDFM:60454,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,60522,stop_area:IDFM:60522,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60522,stop_area:IDFM:60522,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,60536,stop_area:IDFM:60536,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,60536,stop_area:IDFM:60536,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,60542,stop_area:IDFM:60542,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60665,stop_area:IDFM:60665,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,60665,stop_area:IDFM:60665,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,60785,stop_area:IDFM:60785,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,60785,stop_area:IDFM:60785,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,60797,stop_area:IDFM:60797,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60839,stop_area:IDFM:60839,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60839,stop_area:IDFM:60839,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,60915,stop_area:IDFM:60915,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,60915,stop_area:IDFM:60915,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,60915,stop_area:IDFM:60915,source_multimodalStopPlace,line:IDFM:C02529,T12
+ID_REFA_LDA,60981,stop_area:IDFM:60981,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,60981,stop_area:IDFM:60981,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,60985,stop_area:IDFM:60985,source_multimodalStopPlace,line:IDFM:C02529,T12
+ID_REFA_LDA,60987,stop_area:IDFM:60987,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,60987,stop_area:IDFM:60987,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,61094,stop_area:IDFM:61094,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61094,stop_area:IDFM:61094,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61145,stop_area:IDFM:61145,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61145,stop_area:IDFM:61145,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61218,stop_area:IDFM:61218,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61218,stop_area:IDFM:61218,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61318,stop_area:IDFM:61318,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61318,stop_area:IDFM:61318,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61327,stop_area:IDFM:61327,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61327,stop_area:IDFM:61327,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61410,stop_area:IDFM:61410,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61410,stop_area:IDFM:61410,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61410,stop_area:IDFM:61410,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61412,stop_area:IDFM:61412,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61412,stop_area:IDFM:61412,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61414,stop_area:IDFM:61414,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61414,stop_area:IDFM:61414,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61423,stop_area:IDFM:61423,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61423,stop_area:IDFM:61423,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61450,stop_area:IDFM:61450,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61450,stop_area:IDFM:61450,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61480,stop_area:IDFM:61480,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61480,stop_area:IDFM:61480,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61480,stop_area:IDFM:61480,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61537,stop_area:IDFM:61537,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61537,stop_area:IDFM:61537,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61579,stop_area:IDFM:61579,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61579,stop_area:IDFM:61579,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61579,stop_area:IDFM:61579,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61630,stop_area:IDFM:61630,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61630,stop_area:IDFM:61630,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61658,stop_area:IDFM:61658,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61658,stop_area:IDFM:61658,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61727,stop_area:IDFM:61727,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61727,stop_area:IDFM:61727,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61727,stop_area:IDFM:61727,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61763,stop_area:IDFM:61763,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61763,stop_area:IDFM:61763,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61767,stop_area:IDFM:61767,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61767,stop_area:IDFM:61767,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61826,stop_area:IDFM:61826,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61826,stop_area:IDFM:61826,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61850,stop_area:IDFM:61850,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,61850,stop_area:IDFM:61850,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61858,stop_area:IDFM:61858,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,61858,stop_area:IDFM:61858,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,61926,stop_area:IDFM:61926,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,61926,stop_area:IDFM:61926,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61926,stop_area:IDFM:61926,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,61926,stop_area:IDFM:61926,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,61943,stop_area:IDFM:61943,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,61943,stop_area:IDFM:61943,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,61961,stop_area:IDFM:61961,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,61976,stop_area:IDFM:61976,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,61976,stop_area:IDFM:61976,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,62003,stop_area:IDFM:62003,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,62003,stop_area:IDFM:62003,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,62003,stop_area:IDFM:62003,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,62064,stop_area:IDFM:62064,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,62139,stop_area:IDFM:62139,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,62168,stop_area:IDFM:62168,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,62168,stop_area:IDFM:62168,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,62172,stop_area:IDFM:62172,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,62172,stop_area:IDFM:62172,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,62176,stop_area:IDFM:62176,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,62176,stop_area:IDFM:62176,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,62176,stop_area:IDFM:62176,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,62290,stop_area:IDFM:62290,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,62290,stop_area:IDFM:62290,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,62290,stop_area:IDFM:62290,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,62351,stop_area:IDFM:62351,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,62351,stop_area:IDFM:62351,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,62412,stop_area:IDFM:62412,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,62412,stop_area:IDFM:62412,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,62412,stop_area:IDFM:62412,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,62471,stop_area:IDFM:62471,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,62471,stop_area:IDFM:62471,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,62558,stop_area:IDFM:62558,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,62558,stop_area:IDFM:62558,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,62558,stop_area:IDFM:62558,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,62596,stop_area:IDFM:62596,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,62596,stop_area:IDFM:62596,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,62596,stop_area:IDFM:62596,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,62667,stop_area:IDFM:62667,source_multimodalStopPlace,line:IDFM:C02529,T12
+ID_REFA_LDA,62804,stop_area:IDFM:62804,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,62804,stop_area:IDFM:62804,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,62825,stop_area:IDFM:62825,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,62851,stop_area:IDFM:62851,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,62890,stop_area:IDFM:62890,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,62892,stop_area:IDFM:62892,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,62939,stop_area:IDFM:62939,source_multimodalStopPlace,line:IDFM:C02529,T12
+ID_REFA_LDA,62951,stop_area:IDFM:62951,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,62977,stop_area:IDFM:62977,source_multimodalStopPlace,line:IDFM:C02529,T12
+ID_REFA_LDA,62978,stop_area:IDFM:62978,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,63025,stop_area:IDFM:63025,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,63029,stop_area:IDFM:63029,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,63044,stop_area:IDFM:63044,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,63044,stop_area:IDFM:63044,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,63044,stop_area:IDFM:63044,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,63067,stop_area:IDFM:63067,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,63071,stop_area:IDFM:63071,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,63071,stop_area:IDFM:63071,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,63071,stop_area:IDFM:63071,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,63072,stop_area:IDFM:63072,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,63072,stop_area:IDFM:63072,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,63072,stop_area:IDFM:63072,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,63134,stop_area:IDFM:63134,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,63134,stop_area:IDFM:63134,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,63175,stop_area:IDFM:63175,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,63240,stop_area:IDFM:63240,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,63240,stop_area:IDFM:63240,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,63244,stop_area:IDFM:63244,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,63244,stop_area:IDFM:63244,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,63244,stop_area:IDFM:63244,source_multimodalStopPlace,line:IDFM:C02529,T12
+ID_REFA_LDA,63244,stop_area:IDFM:63244,source_multimodalStopPlace,line:IDFM:C02711,V
+ID_REFA_LDA,63320,stop_area:IDFM:63320,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,63320,stop_area:IDFM:63320,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,63352,stop_area:IDFM:63352,source_multimodalStopPlace,line:IDFM:C02711,V
+ID_REFA_LDA,63369,stop_area:IDFM:63369,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,63369,stop_area:IDFM:63369,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,63404,stop_area:IDFM:63404,source_multimodalStopPlace,line:IDFM:C02711,V
+ID_REFA_LDA,63426,stop_area:IDFM:63426,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,63426,stop_area:IDFM:63426,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,63426,stop_area:IDFM:63426,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,63454,stop_area:IDFM:63454,source_multimodalStopPlace,line:IDFM:C02711,V
+ID_REFA_LDA,63523,stop_area:IDFM:63523,source_multimodalStopPlace,line:IDFM:C02711,V
+ID_REFA_LDA,63594,stop_area:IDFM:63594,source_multimodalStopPlace,line:IDFM:C02711,V
+ID_REFA_LDA,63812,stop_area:IDFM:63812,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,63812,stop_area:IDFM:63812,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,63812,stop_area:IDFM:63812,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,63812,stop_area:IDFM:63812,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,63880,stop_area:IDFM:63880,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,63880,stop_area:IDFM:63880,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,63880,stop_area:IDFM:63880,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,63880,stop_area:IDFM:63880,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,63880,stop_area:IDFM:63880,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,63880,stop_area:IDFM:63880,source_multimodalStopPlace,line:IDFM:C02711,V
+ID_REFA_LDA,63886,stop_area:IDFM:63886,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,63893,stop_area:IDFM:63893,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,63893,stop_area:IDFM:63893,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,63923,stop_area:IDFM:63923,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,63923,stop_area:IDFM:63923,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,63923,stop_area:IDFM:63923,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,63923,stop_area:IDFM:63923,source_multimodalStopPlace,line:IDFM:C01794,T6
+ID_REFA_LDA,63923,stop_area:IDFM:63923,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,63955,stop_area:IDFM:63955,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,63955,stop_area:IDFM:63955,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,63989,stop_area:IDFM:63989,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,63999,stop_area:IDFM:63999,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,63999,stop_area:IDFM:63999,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,64021,stop_area:IDFM:64021,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,64025,stop_area:IDFM:64025,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64025,stop_area:IDFM:64025,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,64145,stop_area:IDFM:64145,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64145,stop_area:IDFM:64145,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,64175,stop_area:IDFM:64175,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64175,stop_area:IDFM:64175,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,64194,stop_area:IDFM:64194,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64194,stop_area:IDFM:64194,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,64195,stop_area:IDFM:64195,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64195,stop_area:IDFM:64195,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,64199,stop_area:IDFM:64199,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64199,stop_area:IDFM:64199,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,64246,stop_area:IDFM:64246,source_multimodalStopPlace,line:IDFM:C02344,T13
+ID_REFA_LDA,64251,stop_area:IDFM:64251,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,64301,stop_area:IDFM:64301,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,64338,stop_area:IDFM:64338,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64341,stop_area:IDFM:64341,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,64382,stop_area:IDFM:64382,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,64382,stop_area:IDFM:64382,source_multimodalStopPlace,line:IDFM:C02344,T13
+ID_REFA_LDA,64405,stop_area:IDFM:64405,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,64483,stop_area:IDFM:64483,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,64514,stop_area:IDFM:64514,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,64566,stop_area:IDFM:64566,source_multimodalStopPlace,line:IDFM:C02344,T13
+ID_REFA_LDA,64572,stop_area:IDFM:64572,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64582,stop_area:IDFM:64582,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,64589,stop_area:IDFM:64589,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,64589,stop_area:IDFM:64589,source_multimodalStopPlace,line:IDFM:C02344,T13
+ID_REFA_LDA,64622,stop_area:IDFM:64622,source_multimodalStopPlace,line:IDFM:C02344,T13
+ID_REFA_LDA,64674,stop_area:IDFM:64674,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64741,stop_area:IDFM:64741,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,64741,stop_area:IDFM:64741,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,64741,stop_area:IDFM:64741,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,64741,stop_area:IDFM:64741,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,64741,stop_area:IDFM:64741,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,64883,stop_area:IDFM:64883,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,64883,stop_area:IDFM:64883,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,64883,stop_area:IDFM:64883,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,64883,stop_area:IDFM:64883,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,64918,stop_area:IDFM:64918,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,64918,stop_area:IDFM:64918,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,64918,stop_area:IDFM:64918,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,64918,stop_area:IDFM:64918,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,64918,stop_area:IDFM:64918,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,64945,stop_area:IDFM:64945,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,64949,stop_area:IDFM:64949,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,64949,stop_area:IDFM:64949,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,64949,stop_area:IDFM:64949,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,65048,stop_area:IDFM:65048,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65048,stop_area:IDFM:65048,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,65048,stop_area:IDFM:65048,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,65048,stop_area:IDFM:65048,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,65048,stop_area:IDFM:65048,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,65051,stop_area:IDFM:65051,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,65063,stop_area:IDFM:65063,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65110,stop_area:IDFM:65110,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65190,stop_area:IDFM:65190,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65190,stop_area:IDFM:65190,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,65190,stop_area:IDFM:65190,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,65190,stop_area:IDFM:65190,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,65227,stop_area:IDFM:65227,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,65227,stop_area:IDFM:65227,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,65227,stop_area:IDFM:65227,source_multimodalStopPlace,line:IDFM:C01999,T11
+ID_REFA_LDA,65305,stop_area:IDFM:65305,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,65326,stop_area:IDFM:65326,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,65326,stop_area:IDFM:65326,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65326,stop_area:IDFM:65326,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,65326,stop_area:IDFM:65326,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,65360,stop_area:IDFM:65360,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,65399,stop_area:IDFM:65399,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65441,stop_area:IDFM:65441,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65443,stop_area:IDFM:65443,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65485,stop_area:IDFM:65485,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,65490,stop_area:IDFM:65490,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65490,stop_area:IDFM:65490,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,65490,stop_area:IDFM:65490,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,65542,stop_area:IDFM:65542,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65562,stop_area:IDFM:65562,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,65562,stop_area:IDFM:65562,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,65582,stop_area:IDFM:65582,source_multimodalStopPlace,line:IDFM:C01684,T5
+ID_REFA_LDA,65582,stop_area:IDFM:65582,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,65659,stop_area:IDFM:65659,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65663,stop_area:IDFM:65663,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,65668,stop_area:IDFM:65668,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65669,stop_area:IDFM:65669,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,65669,stop_area:IDFM:65669,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,65669,stop_area:IDFM:65669,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65691,stop_area:IDFM:65691,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65691,stop_area:IDFM:65691,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,65691,stop_area:IDFM:65691,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,65732,stop_area:IDFM:65732,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65749,stop_area:IDFM:65749,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,65749,stop_area:IDFM:65749,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,65752,stop_area:IDFM:65752,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,65752,stop_area:IDFM:65752,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,65770,stop_area:IDFM:65770,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65770,stop_area:IDFM:65770,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,65770,stop_area:IDFM:65770,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,65788,stop_area:IDFM:65788,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65827,stop_area:IDFM:65827,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65897,stop_area:IDFM:65897,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65910,stop_area:IDFM:65910,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,65931,stop_area:IDFM:65931,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,65931,stop_area:IDFM:65931,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65931,stop_area:IDFM:65931,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,65931,stop_area:IDFM:65931,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,65985,stop_area:IDFM:65985,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65988,stop_area:IDFM:65988,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65994,stop_area:IDFM:65994,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,65994,stop_area:IDFM:65994,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,65994,stop_area:IDFM:65994,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,66005,stop_area:IDFM:66005,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,66005,stop_area:IDFM:66005,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66009,stop_area:IDFM:66009,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,66009,stop_area:IDFM:66009,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,66063,stop_area:IDFM:66063,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66079,stop_area:IDFM:66079,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66079,stop_area:IDFM:66079,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,66095,stop_area:IDFM:66095,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,66157,stop_area:IDFM:66157,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,66157,stop_area:IDFM:66157,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,66321,stop_area:IDFM:66321,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,66334,stop_area:IDFM:66334,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,66335,stop_area:IDFM:66335,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,66335,stop_area:IDFM:66335,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66338,stop_area:IDFM:66338,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,66436,stop_area:IDFM:66436,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,66436,stop_area:IDFM:66436,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,66452,stop_area:IDFM:66452,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66484,stop_area:IDFM:66484,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,66491,stop_area:IDFM:66491,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,66491,stop_area:IDFM:66491,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66520,stop_area:IDFM:66520,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66533,stop_area:IDFM:66533,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66533,stop_area:IDFM:66533,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,66535,stop_area:IDFM:66535,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,66535,stop_area:IDFM:66535,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,66557,stop_area:IDFM:66557,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66650,stop_area:IDFM:66650,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,66654,stop_area:IDFM:66654,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66654,stop_area:IDFM:66654,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,66659,stop_area:IDFM:66659,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,66659,stop_area:IDFM:66659,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66672,stop_area:IDFM:66672,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66696,stop_area:IDFM:66696,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,66696,stop_area:IDFM:66696,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,66731,stop_area:IDFM:66731,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,66741,stop_area:IDFM:66741,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,66741,stop_area:IDFM:66741,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,66795,stop_area:IDFM:66795,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66795,stop_area:IDFM:66795,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,66798,stop_area:IDFM:66798,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66803,stop_area:IDFM:66803,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,66803,stop_area:IDFM:66803,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66816,stop_area:IDFM:66816,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,66816,stop_area:IDFM:66816,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66816,stop_area:IDFM:66816,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,66834,stop_area:IDFM:66834,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,66834,stop_area:IDFM:66834,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,66858,stop_area:IDFM:66858,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,66858,stop_area:IDFM:66858,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,66915,stop_area:IDFM:66915,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66934,stop_area:IDFM:66934,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66952,stop_area:IDFM:66952,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,66977,stop_area:IDFM:66977,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,67000,stop_area:IDFM:67000,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67000,stop_area:IDFM:67000,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,67016,stop_area:IDFM:67016,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67027,stop_area:IDFM:67027,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67056,stop_area:IDFM:67056,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,67065,stop_area:IDFM:67065,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67072,stop_area:IDFM:67072,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67076,stop_area:IDFM:67076,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,67107,stop_area:IDFM:67107,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67126,stop_area:IDFM:67126,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67131,stop_area:IDFM:67131,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,67169,stop_area:IDFM:67169,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67169,stop_area:IDFM:67169,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,67172,stop_area:IDFM:67172,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67176,stop_area:IDFM:67176,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67177,stop_area:IDFM:67177,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67180,stop_area:IDFM:67180,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67196,stop_area:IDFM:67196,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,67227,stop_area:IDFM:67227,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67227,stop_area:IDFM:67227,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,67241,stop_area:IDFM:67241,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67292,stop_area:IDFM:67292,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67292,stop_area:IDFM:67292,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,67325,stop_area:IDFM:67325,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,67325,stop_area:IDFM:67325,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,67352,stop_area:IDFM:67352,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,67476,stop_area:IDFM:67476,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,67476,stop_area:IDFM:67476,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,67476,stop_area:IDFM:67476,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,67604,stop_area:IDFM:67604,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,67625,stop_area:IDFM:67625,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,67625,stop_area:IDFM:67625,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,67658,stop_area:IDFM:67658,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,67658,stop_area:IDFM:67658,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,67805,stop_area:IDFM:67805,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,67839,stop_area:IDFM:67839,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,67839,stop_area:IDFM:67839,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,67897,stop_area:IDFM:67897,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,67897,stop_area:IDFM:67897,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,67917,stop_area:IDFM:67917,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,67920,stop_area:IDFM:67920,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,67924,stop_area:IDFM:67924,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,67944,stop_area:IDFM:67944,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,68105,stop_area:IDFM:68105,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,68123,stop_area:IDFM:68123,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,68129,stop_area:IDFM:68129,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,68153,stop_area:IDFM:68153,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,68266,stop_area:IDFM:68266,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,68293,stop_area:IDFM:68293,source_multimodalStopPlace,line:IDFM:C02732,T14
+ID_REFA_LDA,68311,stop_area:IDFM:68311,source_multimodalStopPlace,line:IDFM:C02732,T14
+ID_REFA_LDA,68385,stop_area:IDFM:68385,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,68407,stop_area:IDFM:68407,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,68407,stop_area:IDFM:68407,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,68407,stop_area:IDFM:68407,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,68419,stop_area:IDFM:68419,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,68419,stop_area:IDFM:68419,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,68419,stop_area:IDFM:68419,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,68494,stop_area:IDFM:68494,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,68494,stop_area:IDFM:68494,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,68505,stop_area:IDFM:68505,source_multimodalStopPlace,line:IDFM:C02732,T14
+ID_REFA_LDA,68582,stop_area:IDFM:68582,source_multimodalStopPlace,line:IDFM:C02732,T14
+ID_REFA_LDA,68653,stop_area:IDFM:68653,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,68653,stop_area:IDFM:68653,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,68653,stop_area:IDFM:68653,source_multimodalStopPlace,line:IDFM:C02732,T14
+ID_REFA_LDA,68916,stop_area:IDFM:68916,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,68916,stop_area:IDFM:68916,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,68918,stop_area:IDFM:68918,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,68918,stop_area:IDFM:68918,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,68963,stop_area:IDFM:68963,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,68963,stop_area:IDFM:68963,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,68980,stop_area:IDFM:68980,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,68980,stop_area:IDFM:68980,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,68984,stop_area:IDFM:68984,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,68984,stop_area:IDFM:68984,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,69065,stop_area:IDFM:69065,source_multimodalStopPlace,line:IDFM:C01738,K
+ID_REFA_LDA,69065,stop_area:IDFM:69065,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,69065,stop_area:IDFM:69065,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,69072,stop_area:IDFM:69072,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,69072,stop_area:IDFM:69072,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,69136,stop_area:IDFM:69136,source_multimodalStopPlace,line:IDFM:C01738,K
+ID_REFA_LDA,69136,stop_area:IDFM:69136,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,69162,stop_area:IDFM:69162,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,69196,stop_area:IDFM:69196,source_multimodalStopPlace,line:IDFM:C01738,K
+ID_REFA_LDA,69196,stop_area:IDFM:69196,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,69237,stop_area:IDFM:69237,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,69254,stop_area:IDFM:69254,source_multimodalStopPlace,line:IDFM:C01738,K
+ID_REFA_LDA,69254,stop_area:IDFM:69254,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,69300,stop_area:IDFM:69300,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,69435,stop_area:IDFM:69435,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,69450,stop_area:IDFM:69450,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,69450,stop_area:IDFM:69450,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,69487,stop_area:IDFM:69487,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,69503,stop_area:IDFM:69503,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,69503,stop_area:IDFM:69503,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,69528,stop_area:IDFM:69528,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,69528,stop_area:IDFM:69528,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,69528,stop_area:IDFM:69528,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,69554,stop_area:IDFM:69554,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,69554,stop_area:IDFM:69554,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,69568,stop_area:IDFM:69568,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,69568,stop_area:IDFM:69568,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,69568,stop_area:IDFM:69568,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,69568,stop_area:IDFM:69568,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,69568,stop_area:IDFM:69568,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,69622,stop_area:IDFM:69622,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,69625,stop_area:IDFM:69625,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,69625,stop_area:IDFM:69625,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,69633,stop_area:IDFM:69633,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,69633,stop_area:IDFM:69633,source_multimodalStopPlace,line:IDFM:C01774,T7
+ID_REFA_LDA,69639,stop_area:IDFM:69639,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,69647,stop_area:IDFM:69647,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,69662,stop_area:IDFM:69662,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,69662,stop_area:IDFM:69662,source_multimodalStopPlace,line:IDFM:C02317,T9
+ID_REFA_LDA,69671,stop_area:IDFM:69671,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,69671,stop_area:IDFM:69671,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,69671,stop_area:IDFM:69671,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,69677,stop_area:IDFM:69677,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,69677,stop_area:IDFM:69677,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,69682,stop_area:IDFM:69682,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,69759,stop_area:IDFM:69759,source_multimodalStopPlace,line:IDFM:C01388,ORLYVAL
+ID_REFA_LDA,69759,stop_area:IDFM:69759,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,69813,stop_area:IDFM:69813,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,69813,stop_area:IDFM:69813,source_multimodalStopPlace,line:IDFM:C02528,T10
+ID_REFA_LDA,69852,stop_area:IDFM:69852,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,69852,stop_area:IDFM:69852,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,69884,stop_area:IDFM:69884,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,69884,stop_area:IDFM:69884,source_multimodalStopPlace,line:IDFM:C02666,C1
+ID_REFA_LDA,69906,stop_area:IDFM:69906,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,69950,stop_area:IDFM:69950,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,69950,stop_area:IDFM:69950,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,69950,stop_area:IDFM:69950,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,70021,stop_area:IDFM:70021,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,70033,stop_area:IDFM:70033,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,70064,stop_area:IDFM:70064,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,70064,stop_area:IDFM:70064,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,70133,stop_area:IDFM:70133,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,70143,stop_area:IDFM:70143,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70143,stop_area:IDFM:70143,source_multimodalStopPlace,line:IDFM:C01774,T7
+ID_REFA_LDA,70172,stop_area:IDFM:70172,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,70210,stop_area:IDFM:70210,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,70248,stop_area:IDFM:70248,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70263,stop_area:IDFM:70263,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,70269,stop_area:IDFM:70269,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,70313,stop_area:IDFM:70313,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,70313,stop_area:IDFM:70313,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,70358,stop_area:IDFM:70358,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,70359,stop_area:IDFM:70359,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,70375,stop_area:IDFM:70375,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70393,stop_area:IDFM:70393,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,70412,stop_area:IDFM:70412,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,70426,stop_area:IDFM:70426,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,70427,stop_area:IDFM:70427,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,70441,stop_area:IDFM:70441,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,70452,stop_area:IDFM:70452,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70488,stop_area:IDFM:70488,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70505,stop_area:IDFM:70505,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,70505,stop_area:IDFM:70505,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,70505,stop_area:IDFM:70505,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,70515,stop_area:IDFM:70515,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,70515,stop_area:IDFM:70515,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,70515,stop_area:IDFM:70515,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,70522,stop_area:IDFM:70522,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,70537,stop_area:IDFM:70537,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70543,stop_area:IDFM:70543,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,70562,stop_area:IDFM:70562,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,70584,stop_area:IDFM:70584,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,70584,stop_area:IDFM:70584,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,70584,stop_area:IDFM:70584,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,70586,stop_area:IDFM:70586,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,70596,stop_area:IDFM:70596,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70596,stop_area:IDFM:70596,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,70604,stop_area:IDFM:70604,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70604,stop_area:IDFM:70604,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,70604,stop_area:IDFM:70604,source_multimodalStopPlace,line:IDFM:C02317,T9
+ID_REFA_LDA,70612,stop_area:IDFM:70612,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,70623,stop_area:IDFM:70623,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,70623,stop_area:IDFM:70623,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,70636,stop_area:IDFM:70636,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70636,stop_area:IDFM:70636,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,70640,stop_area:IDFM:70640,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,70645,stop_area:IDFM:70645,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,70645,stop_area:IDFM:70645,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,70648,stop_area:IDFM:70648,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,70657,stop_area:IDFM:70657,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,70657,stop_area:IDFM:70657,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,70671,stop_area:IDFM:70671,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,70686,stop_area:IDFM:70686,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,70686,stop_area:IDFM:70686,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,70698,stop_area:IDFM:70698,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,70705,stop_area:IDFM:70705,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,70713,stop_area:IDFM:70713,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,70721,stop_area:IDFM:70721,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,70829,stop_area:IDFM:70829,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,70829,stop_area:IDFM:70829,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,70902,stop_area:IDFM:70902,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,70940,stop_area:IDFM:70940,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,70945,stop_area:IDFM:70945,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,70956,stop_area:IDFM:70956,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,70956,stop_area:IDFM:70956,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,70990,stop_area:IDFM:70990,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71001,stop_area:IDFM:71001,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71006,stop_area:IDFM:71006,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71006,stop_area:IDFM:71006,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,71013,stop_area:IDFM:71013,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71016,stop_area:IDFM:71016,source_multimodalStopPlace,line:IDFM:C01390,T2
+ID_REFA_LDA,71016,stop_area:IDFM:71016,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71026,stop_area:IDFM:71026,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71030,stop_area:IDFM:71030,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71033,stop_area:IDFM:71033,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71033,stop_area:IDFM:71033,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71033,stop_area:IDFM:71033,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71034,stop_area:IDFM:71034,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71039,stop_area:IDFM:71039,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71041,stop_area:IDFM:71041,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71043,stop_area:IDFM:71043,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71045,stop_area:IDFM:71045,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71045,stop_area:IDFM:71045,source_multimodalStopPlace,line:IDFM:C01390,T2
+ID_REFA_LDA,71045,stop_area:IDFM:71045,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,71054,stop_area:IDFM:71054,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71056,stop_area:IDFM:71056,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71056,stop_area:IDFM:71056,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71056,stop_area:IDFM:71056,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,71063,stop_area:IDFM:71063,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71073,stop_area:IDFM:71073,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71073,stop_area:IDFM:71073,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,71075,stop_area:IDFM:71075,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71076,stop_area:IDFM:71076,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71084,stop_area:IDFM:71084,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71086,stop_area:IDFM:71086,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71088,stop_area:IDFM:71088,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71088,stop_area:IDFM:71088,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71091,stop_area:IDFM:71091,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71092,stop_area:IDFM:71092,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71100,stop_area:IDFM:71100,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71106,stop_area:IDFM:71106,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,71108,stop_area:IDFM:71108,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71113,stop_area:IDFM:71113,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71117,stop_area:IDFM:71117,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71124,stop_area:IDFM:71124,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71125,stop_area:IDFM:71125,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71125,stop_area:IDFM:71125,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71132,stop_area:IDFM:71132,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71133,stop_area:IDFM:71133,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71135,stop_area:IDFM:71135,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71135,stop_area:IDFM:71135,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71135,stop_area:IDFM:71135,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71135,stop_area:IDFM:71135,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,71137,stop_area:IDFM:71137,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71138,stop_area:IDFM:71138,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71139,stop_area:IDFM:71139,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71139,stop_area:IDFM:71139,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71139,stop_area:IDFM:71139,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71139,stop_area:IDFM:71139,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71139,stop_area:IDFM:71139,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,71139,stop_area:IDFM:71139,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,71139,stop_area:IDFM:71139,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,71141,stop_area:IDFM:71141,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71144,stop_area:IDFM:71144,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71147,stop_area:IDFM:71147,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71148,stop_area:IDFM:71148,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71148,stop_area:IDFM:71148,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71150,stop_area:IDFM:71150,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71150,stop_area:IDFM:71150,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71153,stop_area:IDFM:71153,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71156,stop_area:IDFM:71156,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71157,stop_area:IDFM:71157,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71158,stop_area:IDFM:71158,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71159,stop_area:IDFM:71159,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71159,stop_area:IDFM:71159,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71161,stop_area:IDFM:71161,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,71162,stop_area:IDFM:71162,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71166,stop_area:IDFM:71166,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71167,stop_area:IDFM:71167,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71169,stop_area:IDFM:71169,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71170,stop_area:IDFM:71170,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71184,stop_area:IDFM:71184,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71190,stop_area:IDFM:71190,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71197,stop_area:IDFM:71197,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71199,stop_area:IDFM:71199,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71199,stop_area:IDFM:71199,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71199,stop_area:IDFM:71199,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71201,stop_area:IDFM:71201,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71202,stop_area:IDFM:71202,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71203,stop_area:IDFM:71203,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71203,stop_area:IDFM:71203,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71204,stop_area:IDFM:71204,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71206,stop_area:IDFM:71206,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71206,stop_area:IDFM:71206,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,71212,stop_area:IDFM:71212,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71216,stop_area:IDFM:71216,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71217,stop_area:IDFM:71217,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71222,stop_area:IDFM:71222,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71223,stop_area:IDFM:71223,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71224,stop_area:IDFM:71224,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71227,stop_area:IDFM:71227,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71229,stop_area:IDFM:71229,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71232,stop_area:IDFM:71232,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71237,stop_area:IDFM:71237,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71242,stop_area:IDFM:71242,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71243,stop_area:IDFM:71243,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71253,stop_area:IDFM:71253,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71264,stop_area:IDFM:71264,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71264,stop_area:IDFM:71264,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71264,stop_area:IDFM:71264,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71264,stop_area:IDFM:71264,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71264,stop_area:IDFM:71264,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,71269,stop_area:IDFM:71269,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71270,stop_area:IDFM:71270,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71273,stop_area:IDFM:71273,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71274,stop_area:IDFM:71274,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71274,stop_area:IDFM:71274,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71274,stop_area:IDFM:71274,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71277,stop_area:IDFM:71277,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71284,stop_area:IDFM:71284,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71285,stop_area:IDFM:71285,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71285,stop_area:IDFM:71285,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71286,stop_area:IDFM:71286,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71290,stop_area:IDFM:71290,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71292,stop_area:IDFM:71292,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71293,stop_area:IDFM:71293,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71293,stop_area:IDFM:71293,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71294,stop_area:IDFM:71294,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71296,stop_area:IDFM:71296,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71297,stop_area:IDFM:71297,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71297,stop_area:IDFM:71297,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71298,stop_area:IDFM:71298,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71298,stop_area:IDFM:71298,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71298,stop_area:IDFM:71298,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71301,stop_area:IDFM:71301,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71305,stop_area:IDFM:71305,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71305,stop_area:IDFM:71305,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71311,stop_area:IDFM:71311,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71311,stop_area:IDFM:71311,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71311,stop_area:IDFM:71311,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71311,stop_area:IDFM:71311,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71311,stop_area:IDFM:71311,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71313,stop_area:IDFM:71313,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71315,stop_area:IDFM:71315,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71318,stop_area:IDFM:71318,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71318,stop_area:IDFM:71318,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71320,stop_area:IDFM:71320,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71320,stop_area:IDFM:71320,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71321,stop_area:IDFM:71321,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71322,stop_area:IDFM:71322,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71324,stop_area:IDFM:71324,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71324,stop_area:IDFM:71324,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71324,stop_area:IDFM:71324,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,71326,stop_area:IDFM:71326,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71326,stop_area:IDFM:71326,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71328,stop_area:IDFM:71328,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71330,stop_area:IDFM:71330,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71330,stop_area:IDFM:71330,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71333,stop_area:IDFM:71333,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71334,stop_area:IDFM:71334,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71337,stop_area:IDFM:71337,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71337,stop_area:IDFM:71337,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71337,stop_area:IDFM:71337,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71346,stop_area:IDFM:71346,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71346,stop_area:IDFM:71346,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71347,stop_area:IDFM:71347,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71347,stop_area:IDFM:71347,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71347,stop_area:IDFM:71347,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71347,stop_area:IDFM:71347,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,71348,stop_area:IDFM:71348,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71350,stop_area:IDFM:71350,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71351,stop_area:IDFM:71351,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71355,stop_area:IDFM:71355,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71359,stop_area:IDFM:71359,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71359,stop_area:IDFM:71359,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71359,stop_area:IDFM:71359,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71359,stop_area:IDFM:71359,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,71359,stop_area:IDFM:71359,source_multimodalStopPlace,line:IDFM:C01730,P
+ID_REFA_LDA,71359,stop_area:IDFM:71359,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,71363,stop_area:IDFM:71363,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71366,stop_area:IDFM:71366,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71367,stop_area:IDFM:71367,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71370,stop_area:IDFM:71370,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71370,stop_area:IDFM:71370,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71370,stop_area:IDFM:71370,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71370,stop_area:IDFM:71370,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,71370,stop_area:IDFM:71370,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,71370,stop_area:IDFM:71370,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,71370,stop_area:IDFM:71370,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,71370,stop_area:IDFM:71370,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,71376,stop_area:IDFM:71376,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71379,stop_area:IDFM:71379,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71379,stop_area:IDFM:71379,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,71379,stop_area:IDFM:71379,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71379,stop_area:IDFM:71379,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,71382,stop_area:IDFM:71382,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71403,stop_area:IDFM:71403,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71403,stop_area:IDFM:71403,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71407,stop_area:IDFM:71407,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71407,stop_area:IDFM:71407,source_multimodalStopPlace,line:IDFM:C01387,7B
+ID_REFA_LDA,71408,stop_area:IDFM:71408,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71409,stop_area:IDFM:71409,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71409,stop_area:IDFM:71409,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71410,stop_area:IDFM:71410,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71410,stop_area:IDFM:71410,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71410,stop_area:IDFM:71410,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,71410,stop_area:IDFM:71410,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,71410,stop_area:IDFM:71410,source_multimodalStopPlace,line:IDFM:C01738,K
+ID_REFA_LDA,71410,stop_area:IDFM:71410,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,71410,stop_area:IDFM:71410,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,71410,stop_area:IDFM:71410,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,71416,stop_area:IDFM:71416,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71419,stop_area:IDFM:71419,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71420,stop_area:IDFM:71420,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71422,stop_area:IDFM:71422,source_multimodalStopPlace,line:IDFM:C01390,T2
+ID_REFA_LDA,71422,stop_area:IDFM:71422,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,71422,stop_area:IDFM:71422,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,71423,stop_area:IDFM:71423,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71426,stop_area:IDFM:71426,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71426,stop_area:IDFM:71426,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71432,stop_area:IDFM:71432,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71434,stop_area:IDFM:71434,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71435,stop_area:IDFM:71435,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71435,stop_area:IDFM:71435,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71442,stop_area:IDFM:71442,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71450,stop_area:IDFM:71450,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71450,stop_area:IDFM:71450,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,71453,stop_area:IDFM:71453,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71453,stop_area:IDFM:71453,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71469,stop_area:IDFM:71469,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71474,stop_area:IDFM:71474,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71475,stop_area:IDFM:71475,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,71475,stop_area:IDFM:71475,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,71475,stop_area:IDFM:71475,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,71485,stop_area:IDFM:71485,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71492,stop_area:IDFM:71492,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71510,stop_area:IDFM:71510,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71511,stop_area:IDFM:71511,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71511,stop_area:IDFM:71511,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71517,stop_area:IDFM:71517,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71517,stop_area:IDFM:71517,source_multimodalStopPlace,line:IDFM:C01390,T2
+ID_REFA_LDA,71517,stop_area:IDFM:71517,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,71517,stop_area:IDFM:71517,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,71517,stop_area:IDFM:71517,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,71517,stop_area:IDFM:71517,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,71519,stop_area:IDFM:71519,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71521,stop_area:IDFM:71521,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,71528,stop_area:IDFM:71528,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71545,stop_area:IDFM:71545,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,71545,stop_area:IDFM:71545,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,71545,stop_area:IDFM:71545,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,71545,stop_area:IDFM:71545,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71556,stop_area:IDFM:71556,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,71557,stop_area:IDFM:71557,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,71558,stop_area:IDFM:71558,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71572,stop_area:IDFM:71572,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,71572,stop_area:IDFM:71572,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,71572,stop_area:IDFM:71572,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,71576,stop_area:IDFM:71576,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,71579,stop_area:IDFM:71579,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71579,stop_area:IDFM:71579,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,71590,stop_area:IDFM:71590,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,71591,stop_area:IDFM:71591,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71591,stop_area:IDFM:71591,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,71595,stop_area:IDFM:71595,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71597,stop_area:IDFM:71597,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71606,stop_area:IDFM:71606,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71607,stop_area:IDFM:71607,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71607,stop_area:IDFM:71607,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,71607,stop_area:IDFM:71607,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,71607,stop_area:IDFM:71607,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,71607,stop_area:IDFM:71607,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,71609,stop_area:IDFM:71609,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,71609,stop_area:IDFM:71609,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,71614,stop_area:IDFM:71614,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71614,stop_area:IDFM:71614,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71630,stop_area:IDFM:71630,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,71631,stop_area:IDFM:71631,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71634,stop_area:IDFM:71634,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71637,stop_area:IDFM:71637,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71639,stop_area:IDFM:71639,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71647,stop_area:IDFM:71647,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71650,stop_area:IDFM:71650,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71651,stop_area:IDFM:71651,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,71654,stop_area:IDFM:71654,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71654,stop_area:IDFM:71654,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71663,stop_area:IDFM:71663,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71663,stop_area:IDFM:71663,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,71663,stop_area:IDFM:71663,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,71673,stop_area:IDFM:71673,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,71673,stop_area:IDFM:71673,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71673,stop_area:IDFM:71673,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,71673,stop_area:IDFM:71673,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71673,stop_area:IDFM:71673,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,71693,stop_area:IDFM:71693,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71694,stop_area:IDFM:71694,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71697,stop_area:IDFM:71697,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71703,stop_area:IDFM:71703,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71710,stop_area:IDFM:71710,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71710,stop_area:IDFM:71710,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,71718,stop_area:IDFM:71718,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,71718,stop_area:IDFM:71718,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,71718,stop_area:IDFM:71718,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,71725,stop_area:IDFM:71725,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71728,stop_area:IDFM:71728,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71750,stop_area:IDFM:71750,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71751,stop_area:IDFM:71751,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71756,stop_area:IDFM:71756,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71777,stop_area:IDFM:71777,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,71781,stop_area:IDFM:71781,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71785,stop_area:IDFM:71785,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71787,stop_area:IDFM:71787,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71787,stop_area:IDFM:71787,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71795,stop_area:IDFM:71795,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71799,stop_area:IDFM:71799,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71799,stop_area:IDFM:71799,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,71801,stop_area:IDFM:71801,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71803,stop_area:IDFM:71803,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71803,stop_area:IDFM:71803,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,71808,stop_area:IDFM:71808,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71808,stop_area:IDFM:71808,source_multimodalStopPlace,line:IDFM:C01386,3B
+ID_REFA_LDA,71815,stop_area:IDFM:71815,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71817,stop_area:IDFM:71817,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,71828,stop_area:IDFM:71828,source_multimodalStopPlace,line:IDFM:C01386,3B
+ID_REFA_LDA,71834,stop_area:IDFM:71834,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71840,stop_area:IDFM:71840,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71853,stop_area:IDFM:71853,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71853,stop_area:IDFM:71853,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71860,stop_area:IDFM:71860,source_multimodalStopPlace,line:IDFM:C01386,3B
+ID_REFA_LDA,71864,stop_area:IDFM:71864,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71868,stop_area:IDFM:71868,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71870,stop_area:IDFM:71870,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71885,stop_area:IDFM:71885,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71885,stop_area:IDFM:71885,source_multimodalStopPlace,line:IDFM:C01387,7B
+ID_REFA_LDA,71889,stop_area:IDFM:71889,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71889,stop_area:IDFM:71889,source_multimodalStopPlace,line:IDFM:C01386,3B
+ID_REFA_LDA,71889,stop_area:IDFM:71889,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,71893,stop_area:IDFM:71893,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71900,stop_area:IDFM:71900,source_multimodalStopPlace,line:IDFM:C01387,7B
+ID_REFA_LDA,71906,stop_area:IDFM:71906,source_multimodalStopPlace,line:IDFM:C01387,7B
+ID_REFA_LDA,71909,stop_area:IDFM:71909,source_multimodalStopPlace,line:IDFM:C01381,11
+ID_REFA_LDA,71911,stop_area:IDFM:71911,source_multimodalStopPlace,line:IDFM:C01387,7B
+ID_REFA_LDA,71920,stop_area:IDFM:71920,source_multimodalStopPlace,line:IDFM:C01387,7B
+ID_REFA_LDA,71930,stop_area:IDFM:71930,source_multimodalStopPlace,line:IDFM:C01387,7B
+ID_REFA_LDA,71935,stop_area:IDFM:71935,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,71935,stop_area:IDFM:71935,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,71940,stop_area:IDFM:71940,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71940,stop_area:IDFM:71940,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71940,stop_area:IDFM:71940,source_multimodalStopPlace,line:IDFM:C01387,7B
+ID_REFA_LDA,71957,stop_area:IDFM:71957,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71961,stop_area:IDFM:71961,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,71961,stop_area:IDFM:71961,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71961,stop_area:IDFM:71961,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71972,stop_area:IDFM:71972,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71977,stop_area:IDFM:71977,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,71989,stop_area:IDFM:71989,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,71989,stop_area:IDFM:71989,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,72004,stop_area:IDFM:72004,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,72013,stop_area:IDFM:72013,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,72024,stop_area:IDFM:72024,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,72028,stop_area:IDFM:72028,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,72031,stop_area:IDFM:72031,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,72033,stop_area:IDFM:72033,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,72037,stop_area:IDFM:72037,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,72037,stop_area:IDFM:72037,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,72037,stop_area:IDFM:72037,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,72039,stop_area:IDFM:72039,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,72041,stop_area:IDFM:72041,source_multimodalStopPlace,line:IDFM:C01389,T1
+ID_REFA_LDA,72041,stop_area:IDFM:72041,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,72041,stop_area:IDFM:72041,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,72057,stop_area:IDFM:72057,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,72064,stop_area:IDFM:72064,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,72064,stop_area:IDFM:72064,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,72073,stop_area:IDFM:72073,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,72073,stop_area:IDFM:72073,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,72078,stop_area:IDFM:72078,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72078,stop_area:IDFM:72078,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,72118,stop_area:IDFM:72118,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72124,stop_area:IDFM:72124,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,72126,stop_area:IDFM:72126,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,72126,stop_area:IDFM:72126,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,72128,stop_area:IDFM:72128,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72132,stop_area:IDFM:72132,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,72132,stop_area:IDFM:72132,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,72132,stop_area:IDFM:72132,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,72132,stop_area:IDFM:72132,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,72148,stop_area:IDFM:72148,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,72148,stop_area:IDFM:72148,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,72148,stop_area:IDFM:72148,source_multimodalStopPlace,line:IDFM:C01748,TER Normandie
+ID_REFA_LDA,72148,stop_area:IDFM:72148,source_multimodalStopPlace,line:IDFM:C02375,TER Normandie
+ID_REFA_LDA,72168,stop_area:IDFM:72168,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72168,stop_area:IDFM:72168,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,72177,stop_area:IDFM:72177,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,72179,stop_area:IDFM:72179,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,72203,stop_area:IDFM:72203,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72206,stop_area:IDFM:72206,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,72211,stop_area:IDFM:72211,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,72211,stop_area:IDFM:72211,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,72217,stop_area:IDFM:72217,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72225,stop_area:IDFM:72225,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,72240,stop_area:IDFM:72240,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72244,stop_area:IDFM:72244,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,72285,stop_area:IDFM:72285,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72285,stop_area:IDFM:72285,source_multimodalStopPlace,line:IDFM:C01795,T8
+ID_REFA_LDA,72286,stop_area:IDFM:72286,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72287,stop_area:IDFM:72287,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,72303,stop_area:IDFM:72303,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,72323,stop_area:IDFM:72323,source_multimodalStopPlace,line:IDFM:C01389,T1
+ID_REFA_LDA,72323,stop_area:IDFM:72323,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,72323,stop_area:IDFM:72323,source_multimodalStopPlace,line:IDFM:C01737,H
+ID_REFA_LDA,72323,stop_area:IDFM:72323,source_multimodalStopPlace,line:IDFM:C01746,TER Hauts-de-France
+ID_REFA_LDA,72323,stop_area:IDFM:72323,source_multimodalStopPlace,line:IDFM:C01795,T8
+ID_REFA_LDA,72323,stop_area:IDFM:72323,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,72326,stop_area:IDFM:72326,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72326,stop_area:IDFM:72326,source_multimodalStopPlace,line:IDFM:C01389,T1
+ID_REFA_LDA,72358,stop_area:IDFM:72358,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,72383,stop_area:IDFM:72383,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,72383,stop_area:IDFM:72383,source_multimodalStopPlace,line:IDFM:C01795,T8
+ID_REFA_LDA,72383,stop_area:IDFM:72383,source_multimodalStopPlace,line:IDFM:C01999,T11
+ID_REFA_LDA,72396,stop_area:IDFM:72396,source_multimodalStopPlace,line:IDFM:C01795,T8
+ID_REFA_LDA,72396,stop_area:IDFM:72396,source_multimodalStopPlace,line:IDFM:C01999,T11
+ID_REFA_LDA,72421,stop_area:IDFM:72421,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,72421,stop_area:IDFM:72421,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,72430,stop_area:IDFM:72430,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,72430,stop_area:IDFM:72430,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,72460,stop_area:IDFM:72460,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,72486,stop_area:IDFM:72486,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,72486,stop_area:IDFM:72486,source_multimodalStopPlace,line:IDFM:C01389,T1
+ID_REFA_LDA,72598,stop_area:IDFM:72598,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,72598,stop_area:IDFM:72598,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,72641,stop_area:IDFM:72641,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,72641,stop_area:IDFM:72641,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,72641,stop_area:IDFM:72641,source_multimodalStopPlace,line:IDFM:C01999,T11
+ID_REFA_LDA,72646,stop_area:IDFM:72646,source_multimodalStopPlace,line:IDFM:C01738,K
+ID_REFA_LDA,72646,stop_area:IDFM:72646,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,72646,stop_area:IDFM:72646,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,72646,stop_area:IDFM:72646,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,72648,stop_area:IDFM:72648,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,72648,stop_area:IDFM:72648,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,72652,stop_area:IDFM:72652,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,72652,stop_area:IDFM:72652,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,72787,stop_area:IDFM:72787,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,72787,stop_area:IDFM:72787,source_multimodalStopPlace,line:IDFM:C01999,T11
+ID_REFA_LDA,72881,stop_area:IDFM:72881,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,72929,stop_area:IDFM:72929,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,72998,stop_area:IDFM:72998,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,73042,stop_area:IDFM:73042,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,73096,stop_area:IDFM:73096,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,73096,stop_area:IDFM:73096,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,73097,stop_area:IDFM:73097,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,73097,stop_area:IDFM:73097,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,73098,stop_area:IDFM:73098,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,73098,stop_area:IDFM:73098,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,73163,stop_area:IDFM:73163,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,73166,stop_area:IDFM:73166,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,73190,stop_area:IDFM:73190,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,73266,stop_area:IDFM:73266,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,73266,stop_area:IDFM:73266,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,73278,stop_area:IDFM:73278,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,73278,stop_area:IDFM:73278,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,73297,stop_area:IDFM:73297,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,73297,stop_area:IDFM:73297,source_multimodalStopPlace,line:IDFM:C01747,TER Grand-Est
+ID_REFA_LDA,73312,stop_area:IDFM:73312,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,73334,stop_area:IDFM:73334,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,73360,stop_area:IDFM:73360,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,73411,stop_area:IDFM:73411,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,73439,stop_area:IDFM:73439,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,73439,stop_area:IDFM:73439,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,73482,stop_area:IDFM:73482,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,73482,stop_area:IDFM:73482,source_multimodalStopPlace,line:IDFM:C01863,TER Hauts-de-France
+ID_REFA_LDA,73491,stop_area:IDFM:73491,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,73547,stop_area:IDFM:73547,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,73568,stop_area:IDFM:73568,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,73596,stop_area:IDFM:73596,source_multimodalStopPlace,line:IDFM:C00563,CDG VAL
+ID_REFA_LDA,73596,stop_area:IDFM:73596,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,73602,stop_area:IDFM:73602,source_multimodalStopPlace,line:IDFM:C02344,T13
+ID_REFA_LDA,73603,stop_area:IDFM:73603,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,73604,stop_area:IDFM:73604,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,73604,stop_area:IDFM:73604,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,73604,stop_area:IDFM:73604,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,73605,stop_area:IDFM:73605,source_multimodalStopPlace,line:IDFM:C01739,J
+ID_REFA_LDA,73605,stop_area:IDFM:73605,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,73605,stop_area:IDFM:73605,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,73614,stop_area:IDFM:73614,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,73617,stop_area:IDFM:73617,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,73618,stop_area:IDFM:73618,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,73618,stop_area:IDFM:73618,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,73620,stop_area:IDFM:73620,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,73620,stop_area:IDFM:73620,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,73620,stop_area:IDFM:73620,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,73621,stop_area:IDFM:73621,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,73622,stop_area:IDFM:73622,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,73624,stop_area:IDFM:73624,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,73624,stop_area:IDFM:73624,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,73624,stop_area:IDFM:73624,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,73624,stop_area:IDFM:73624,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,73624,stop_area:IDFM:73624,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,73625,stop_area:IDFM:73625,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,73625,stop_area:IDFM:73625,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,73625,stop_area:IDFM:73625,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,73625,stop_area:IDFM:73625,source_multimodalStopPlace,line:IDFM:C01857,TER Centre - Val-de-Loire
+ID_REFA_LDA,73625,stop_area:IDFM:73625,source_multimodalStopPlace,line:IDFM:C02368,TER Centre - Val de Loire
+ID_REFA_LDA,73626,stop_area:IDFM:73626,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,73626,stop_area:IDFM:73626,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,73626,stop_area:IDFM:73626,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,73626,stop_area:IDFM:73626,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,73626,stop_area:IDFM:73626,source_multimodalStopPlace,line:IDFM:C01742,A
+ID_REFA_LDA,73626,stop_area:IDFM:73626,source_multimodalStopPlace,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+ID_REFA_LDA,73627,stop_area:IDFM:73627,source_multimodalStopPlace,line:IDFM:C01728,D
+ID_REFA_LDA,73627,stop_area:IDFM:73627,source_multimodalStopPlace,line:IDFM:C01731,R
+ID_REFA_LDA,73630,stop_area:IDFM:73630,source_multimodalStopPlace,line:IDFM:C01371,1
+ID_REFA_LDA,73633,stop_area:IDFM:73633,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,73633,stop_area:IDFM:73633,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,73633,stop_area:IDFM:73633,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,73634,stop_area:IDFM:73634,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,73635,stop_area:IDFM:73635,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,73636,stop_area:IDFM:73636,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,73636,stop_area:IDFM:73636,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,73639,stop_area:IDFM:73639,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,73640,stop_area:IDFM:73640,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,73641,stop_area:IDFM:73641,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,73642,stop_area:IDFM:73642,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,73647,stop_area:IDFM:73647,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,73648,stop_area:IDFM:73648,source_multimodalStopPlace,line:IDFM:C01375,5
+ID_REFA_LDA,73650,stop_area:IDFM:73650,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,73651,stop_area:IDFM:73651,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,73653,stop_area:IDFM:73653,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,73656,stop_area:IDFM:73656,source_multimodalStopPlace,line:IDFM:C01376,6
+ID_REFA_LDA,73657,stop_area:IDFM:73657,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,73658,stop_area:IDFM:73658,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,73658,stop_area:IDFM:73658,source_multimodalStopPlace,line:IDFM:C01380,10
+ID_REFA_LDA,73661,stop_area:IDFM:73661,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,73667,stop_area:IDFM:73667,source_multimodalStopPlace,line:IDFM:C01373,3
+ID_REFA_LDA,73671,stop_area:IDFM:73671,source_multimodalStopPlace,line:IDFM:C01372,2
+ID_REFA_LDA,73675,stop_area:IDFM:73675,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,73688,stop_area:IDFM:73688,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,73689,stop_area:IDFM:73689,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,73689,stop_area:IDFM:73689,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,73690,stop_area:IDFM:73690,source_multimodalStopPlace,line:IDFM:C01379,9
+ID_REFA_LDA,73695,stop_area:IDFM:73695,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,73696,stop_area:IDFM:73696,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,73696,stop_area:IDFM:73696,source_multimodalStopPlace,line:IDFM:C01389,T1
+ID_REFA_LDA,73699,stop_area:IDFM:73699,source_multimodalStopPlace,line:IDFM:C00563,CDG VAL
+ID_REFA_LDA,73699,stop_area:IDFM:73699,source_multimodalStopPlace,line:IDFM:C01743,B
+ID_REFA_LDA,73709,stop_area:IDFM:73709,source_multimodalStopPlace,line:IDFM:C01843,T4
+ID_REFA_LDA,73718,stop_area:IDFM:73718,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,73718,stop_area:IDFM:73718,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,73718,stop_area:IDFM:73718,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,73721,stop_area:IDFM:73721,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,73731,stop_area:IDFM:73731,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,73731,stop_area:IDFM:73731,source_multimodalStopPlace,line:IDFM:C01736,N
+ID_REFA_LDA,73731,stop_area:IDFM:73731,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,73731,stop_area:IDFM:73731,source_multimodalStopPlace,line:IDFM:C01744,TER Centre - Val de Loire
+ID_REFA_LDA,73731,stop_area:IDFM:73731,source_multimodalStopPlace,line:IDFM:C02344,T13
+ID_REFA_LDA,73731,stop_area:IDFM:73731,source_multimodalStopPlace,line:IDFM:C02370,TER Normandie
+ID_REFA_LDA,73749,stop_area:IDFM:73749,source_multimodalStopPlace,line:IDFM:C01740,L
+ID_REFA_LDA,73749,stop_area:IDFM:73749,source_multimodalStopPlace,line:IDFM:C01741,U
+ID_REFA_LDA,73766,stop_area:IDFM:73766,source_multimodalStopPlace,line:IDFM:C01383,13
+ID_REFA_LDA,73788,stop_area:IDFM:73788,source_multimodalStopPlace,line:IDFM:C01377,7
+ID_REFA_LDA,73788,stop_area:IDFM:73788,source_multimodalStopPlace,line:IDFM:C01384,14
+ID_REFA_LDA,73794,stop_area:IDFM:73794,source_multimodalStopPlace,line:IDFM:C01374,4
+ID_REFA_LDA,73798,stop_area:IDFM:73798,source_multimodalStopPlace,line:IDFM:C01679,T3b
+ID_REFA_LDA,73798,stop_area:IDFM:73798,source_multimodalStopPlace,line:IDFM:C01729,E
+ID_REFA_LDA,73844,stop_area:IDFM:73844,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,73849,stop_area:IDFM:73849,source_multimodalStopPlace,line:IDFM:C01385,FUNICULAIRE
+ID_REFA_LDA,74001,stop_area:IDFM:74001,source_multimodalStopPlace,line:IDFM:C01378,8
+ID_REFA_LDA,74002,stop_area:IDFM:74002,source_multimodalStopPlace,line:IDFM:C01391,T3a
+ID_REFA_LDA,74002,stop_area:IDFM:74002,source_multimodalStopPlace,line:IDFM:C01727,C
+ID_REFA_LDA,74041,stop_area:IDFM:74041,source_multimodalStopPlace,line:IDFM:C01382,12
+ID_REFA_LDA,74265,stop_area:IDFM:74265,source_multimodalStopPlace,line:IDFM:C01743,B
+CODE_STIF_ARRET,1,stop_area:IDFM:61218,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,1,stop_area:IDFM:61218,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,10,stop_area:IDFM:59825,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,100,stop_area:IDFM:72148,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,100,stop_area:IDFM:72148,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,100,stop_area:IDFM:72148,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,100,stop_area:IDFM:72148,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,101,stop_area:IDFM:59447,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,102,stop_area:IDFM:59403,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,104,stop_area:IDFM:66452,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,105,stop_area:IDFM:69554,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,105,stop_area:IDFM:69554,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,106,stop_area:IDFM:74002,TN_PA,line:IDFM:C01391,T3a
+CODE_STIF_ARRET,106,stop_area:IDFM:74002,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,107,stop_area:IDFM:67172,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,108,stop_area:IDFM:60247,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,108,stop_area:IDFM:60247,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,109,stop_area:IDFM:63244,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,109,stop_area:IDFM:63244,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,109,stop_area:IDFM:63244,TN_PA,line:IDFM:C02529,T12
+CODE_STIF_ARRET,109,stop_area:IDFM:63244,TN_PA,line:IDFM:C02711,V
+CODE_STIF_ARRET,11,stop_area:IDFM:65582,TN_PA,line:IDFM:C01684,T5
+CODE_STIF_ARRET,11,stop_area:IDFM:65582,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,110,stop_area:IDFM:62558,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,110,stop_area:IDFM:62558,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,110,stop_area:IDFM:62558,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,111,stop_area:IDFM:69950,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,111,stop_area:IDFM:69950,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,111,stop_area:IDFM:69950,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,113,stop_area:IDFM:70713,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,114,stop_area:IDFM:66338,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,115,stop_area:IDFM:65562,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,115,stop_area:IDFM:65562,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,116,stop_area:IDFM:426280,TN_PA,line:IDFM:C01381,11
+CODE_STIF_ARRET,116,stop_area:IDFM:426280,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,116,stop_area:IDFM:426280,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,118,stop_area:IDFM:60665,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,118,stop_area:IDFM:60665,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,119,stop_area:IDFM:64251,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,12,stop_area:IDFM:61480,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,12,stop_area:IDFM:61480,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,12,stop_area:IDFM:61480,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,120,stop_area:IDFM:68311,TN_PA,line:IDFM:C02732,T14
+CODE_STIF_ARRET,121,stop_area:IDFM:68918,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,121,stop_area:IDFM:68918,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,122,stop_area:IDFM:67658,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,122,stop_area:IDFM:67658,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,123,stop_area:IDFM:61943,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,123,stop_area:IDFM:61943,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,124,stop_area:IDFM:64021,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,125,stop_area:IDFM:71453,TN_PA,line:IDFM:C01373,3
+CODE_STIF_ARRET,125,stop_area:IDFM:71453,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,126,stop_area:IDFM:67227,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,126,stop_area:IDFM:67227,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,128,stop_area:IDFM:60839,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,128,stop_area:IDFM:60839,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,129,stop_area:IDFM:66977,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,13,stop_area:IDFM:63886,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,131,stop_area:IDFM:61412,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,131,stop_area:IDFM:61412,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,133,stop_area:IDFM:59420,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,135,stop_area:IDFM:59565,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,137,stop_area:IDFM:59948,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,137,stop_area:IDFM:59948,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,138,stop_area:IDFM:65048,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,138,stop_area:IDFM:65048,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,138,stop_area:IDFM:65048,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,138,stop_area:IDFM:65048,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,138,stop_area:IDFM:65048,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,139,stop_area:IDFM:64341,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,14,stop_area:IDFM:59734,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,14,stop_area:IDFM:59734,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,140,stop_area:IDFM:71135,TN_PA,line:IDFM:C01375,5
+CODE_STIF_ARRET,140,stop_area:IDFM:71135,TN_PA,line:IDFM:C01380,10
+CODE_STIF_ARRET,140,stop_area:IDFM:71135,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,140,stop_area:IDFM:71135,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,141,stop_area:IDFM:61658,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,141,stop_area:IDFM:61658,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,142,stop_area:IDFM:62064,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,143,stop_area:IDFM:62176,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,143,stop_area:IDFM:62176,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,143,stop_area:IDFM:62176,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,144,stop_area:IDFM:67176,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,146,stop_area:IDFM:65443,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,147,stop_area:IDFM:72303,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,148,stop_area:IDFM:67241,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,149,stop_area:IDFM:73699,TN_PA,line:IDFM:C00563,CDG VAL
+CODE_STIF_ARRET,149,stop_area:IDFM:73699,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,150,stop_area:IDFM:69237,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,151,stop_area:IDFM:67805,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,152,stop_area:IDFM:60072,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,152,stop_area:IDFM:60072,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,155,stop_area:IDFM:72124,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,157,stop_area:IDFM:71609,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,157,stop_area:IDFM:71609,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,158,stop_area:IDFM:70515,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,158,stop_area:IDFM:70515,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,158,stop_area:IDFM:70515,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,16,stop_area:IDFM:71359,TN_PA,line:IDFM:C01374,4
+CODE_STIF_ARRET,16,stop_area:IDFM:71359,TN_PA,line:IDFM:C01375,5
+CODE_STIF_ARRET,16,stop_area:IDFM:71359,TN_PA,line:IDFM:C01377,7
+CODE_STIF_ARRET,16,stop_area:IDFM:71359,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,16,stop_area:IDFM:71359,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,16,stop_area:IDFM:71359,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,160,stop_area:IDFM:69852,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,160,stop_area:IDFM:69852,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,161,stop_area:IDFM:66816,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,161,stop_area:IDFM:66816,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,161,stop_area:IDFM:66816,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,162,stop_area:IDFM:61145,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,162,stop_area:IDFM:61145,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,163,stop_area:IDFM:63072,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,163,stop_area:IDFM:63072,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,163,stop_area:IDFM:63072,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,165,stop_area:IDFM:66063,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,17,stop_area:IDFM:71379,TN_PA,line:IDFM:C01371,1
+CODE_STIF_ARRET,17,stop_area:IDFM:71379,TN_PA,line:IDFM:C01679,T3b
+CODE_STIF_ARRET,17,stop_area:IDFM:71379,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,17,stop_area:IDFM:71379,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,171,stop_area:IDFM:478733,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,172,stop_area:IDFM:61423,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,172,stop_area:IDFM:61423,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,173,stop_area:IDFM:60797,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,175,stop_area:IDFM:422420,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,175,stop_area:IDFM:422420,TN_PA,line:IDFM:C01794,T6
+CODE_STIF_ARRET,176,stop_area:IDFM:65931,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,176,stop_area:IDFM:65931,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,176,stop_area:IDFM:65931,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,176,stop_area:IDFM:65931,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,177,stop_area:IDFM:73482,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,177,stop_area:IDFM:73482,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,178,stop_area:IDFM:72421,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,178,stop_area:IDFM:72421,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,179,stop_area:IDFM:67027,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,180,stop_area:IDFM:72041,TN_PA,line:IDFM:C01389,T1
+CODE_STIF_ARRET,180,stop_area:IDFM:72041,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,180,stop_area:IDFM:72041,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,181,stop_area:IDFM:71321,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,182,stop_area:IDFM:71286,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,183,stop_area:IDFM:70956,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,183,stop_area:IDFM:70956,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,184,stop_area:IDFM:66654,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,184,stop_area:IDFM:66654,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,185,stop_area:IDFM:424396,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,185,stop_area:IDFM:424396,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,188,stop_area:IDFM:65749,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,188,stop_area:IDFM:65749,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,189,stop_area:IDFM:66005,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,189,stop_area:IDFM:66005,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,19,stop_area:IDFM:73798,TN_PA,line:IDFM:C01679,T3b
+CODE_STIF_ARRET,19,stop_area:IDFM:73798,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,190,stop_area:IDFM:62351,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,190,stop_area:IDFM:62351,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,191,stop_area:IDFM:65190,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,191,stop_area:IDFM:65190,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,191,stop_area:IDFM:65190,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,191,stop_area:IDFM:65190,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,193,stop_area:IDFM:61976,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,193,stop_area:IDFM:61976,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,194,stop_area:IDFM:59984,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,195,stop_area:IDFM:65326,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,195,stop_area:IDFM:65326,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,195,stop_area:IDFM:65326,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,195,stop_area:IDFM:65326,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,196,stop_area:IDFM:73626,TN_PA,line:IDFM:C01371,1
+CODE_STIF_ARRET,196,stop_area:IDFM:73626,TN_PA,line:IDFM:C01384,14
+CODE_STIF_ARRET,196,stop_area:IDFM:73626,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,196,stop_area:IDFM:73626,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,196,stop_area:IDFM:73626,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,196,stop_area:IDFM:73626,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,197,stop_area:IDFM:59429,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,198,stop_area:IDFM:65490,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,198,stop_area:IDFM:65490,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,198,stop_area:IDFM:65490,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,199,stop_area:IDFM:69568,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,199,stop_area:IDFM:69568,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,199,stop_area:IDFM:69568,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,199,stop_area:IDFM:69568,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,199,stop_area:IDFM:69568,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,2,stop_area:IDFM:70412,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,20,stop_area:IDFM:67016,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,202,stop_area:IDFM:60785,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,202,stop_area:IDFM:60785,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,205,stop_area:IDFM:63071,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,205,stop_area:IDFM:63071,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,205,stop_area:IDFM:63071,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,206,stop_area:IDFM:73749,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,206,stop_area:IDFM:73749,TN_PA,line:IDFM:C01741,U
+CODE_STIF_ARRET,207,stop_area:IDFM:59661,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,209,stop_area:IDFM:73278,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,209,stop_area:IDFM:73278,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,21,stop_area:IDFM:60915,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,21,stop_area:IDFM:60915,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,21,stop_area:IDFM:60915,TN_PA,line:IDFM:C02529,T12
+CODE_STIF_ARRET,210,stop_area:IDFM:63880,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,210,stop_area:IDFM:63880,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,210,stop_area:IDFM:63880,TN_PA,line:IDFM:C01741,U
+CODE_STIF_ARRET,210,stop_area:IDFM:63880,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,210,stop_area:IDFM:63880,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,210,stop_area:IDFM:63880,TN_PA,line:IDFM:C02711,V
+CODE_STIF_ARRET,212,stop_area:IDFM:72244,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,214,stop_area:IDFM:66157,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,214,stop_area:IDFM:66157,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,215,stop_area:IDFM:71016,TN_PA,line:IDFM:C01390,T2
+CODE_STIF_ARRET,215,stop_area:IDFM:71016,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,216,stop_area:IDFM:65542,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,217,stop_area:IDFM:478855,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,217,stop_area:IDFM:478855,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,218,stop_area:IDFM:71229,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,219,stop_area:IDFM:67625,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,219,stop_area:IDFM:67625,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,22,stop_area:IDFM:64175,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,22,stop_area:IDFM:64175,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,220,stop_area:IDFM:73688,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,221,stop_area:IDFM:66934,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,222,stop_area:IDFM:64674,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,223,stop_area:IDFM:71935,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,223,stop_area:IDFM:71935,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,224,stop_area:IDFM:67107,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,227,stop_area:IDFM:63923,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,227,stop_area:IDFM:63923,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,227,stop_area:IDFM:63923,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,227,stop_area:IDFM:63923,TN_PA,line:IDFM:C01794,T6
+CODE_STIF_ARRET,227,stop_area:IDFM:63923,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,228,stop_area:IDFM:70584,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,228,stop_area:IDFM:70584,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,228,stop_area:IDFM:70584,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,229,stop_area:IDFM:62804,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,229,stop_area:IDFM:62804,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,232,stop_area:IDFM:64338,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,233,stop_area:IDFM:69639,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,235,stop_area:IDFM:67076,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,236,stop_area:IDFM:70313,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,236,stop_area:IDFM:70313,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,238,stop_area:IDFM:63594,TN_PA,line:IDFM:C02711,V
+CODE_STIF_ARRET,240,stop_area:IDFM:68494,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,240,stop_area:IDFM:68494,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,241,stop_area:IDFM:67177,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,242,stop_area:IDFM:67056,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,244,stop_area:IDFM:69072,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,244,stop_area:IDFM:69072,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,245,stop_area:IDFM:69682,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,246,stop_area:IDFM:71274,TN_PA,line:IDFM:C01378,8
+CODE_STIF_ARRET,246,stop_area:IDFM:71274,TN_PA,line:IDFM:C01383,13
+CODE_STIF_ARRET,246,stop_area:IDFM:71274,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,248,stop_area:IDFM:69435,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,249,stop_area:IDFM:462934,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,249,stop_area:IDFM:462934,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,25,stop_area:IDFM:59940,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,25,stop_area:IDFM:59940,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,250,stop_area:IDFM:65441,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,251,stop_area:IDFM:422067,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,251,stop_area:IDFM:422067,TN_PA,line:IDFM:C01741,U
+CODE_STIF_ARRET,253,stop_area:IDFM:60981,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,253,stop_area:IDFM:60981,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,254,stop_area:IDFM:61961,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,256,stop_area:IDFM:72641,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,256,stop_area:IDFM:72641,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,256,stop_area:IDFM:72641,TN_PA,line:IDFM:C01999,T11
+CODE_STIF_ARRET,257,stop_area:IDFM:424296,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,257,stop_area:IDFM:424296,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,258,stop_area:IDFM:65752,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,258,stop_area:IDFM:65752,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,259,stop_area:IDFM:60084,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,26,stop_area:IDFM:492980,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,260,stop_area:IDFM:59843,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,262,stop_area:IDFM:66533,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,262,stop_area:IDFM:66533,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,263,stop_area:IDFM:72179,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,264,stop_area:IDFM:66915,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,266,stop_area:IDFM:69528,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,266,stop_area:IDFM:69528,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,266,stop_area:IDFM:69528,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,267,stop_area:IDFM:60052,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,267,stop_area:IDFM:60052,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,269,stop_area:IDFM:65110,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,27,stop_area:IDFM:73547,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,270,stop_area:IDFM:66335,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,270,stop_area:IDFM:66335,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,271,stop_area:IDFM:64145,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,271,stop_area:IDFM:64145,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,273,stop_area:IDFM:73605,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,273,stop_area:IDFM:73605,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,273,stop_area:IDFM:73605,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,275,stop_area:IDFM:73718,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,275,stop_area:IDFM:73718,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,275,stop_area:IDFM:73718,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,276,stop_area:IDFM:72132,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,276,stop_area:IDFM:72132,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,276,stop_area:IDFM:72132,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,276,stop_area:IDFM:72132,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,277,stop_area:IDFM:59836,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,277,stop_area:IDFM:59836,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,278,stop_area:IDFM:64572,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,279,stop_area:IDFM:72211,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,279,stop_area:IDFM:72211,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,280,stop_area:IDFM:68407,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,280,stop_area:IDFM:68407,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,280,stop_area:IDFM:68407,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,281,stop_area:IDFM:70686,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,281,stop_area:IDFM:70686,TN_PA,line:IDFM:C01741,U
+CODE_STIF_ARRET,282,stop_area:IDFM:62168,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,282,stop_area:IDFM:62168,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,284,stop_area:IDFM:73491,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,286,stop_area:IDFM:64382,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,286,stop_area:IDFM:64382,TN_PA,line:IDFM:C02344,T13
+CODE_STIF_ARRET,287,stop_area:IDFM:73297,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,287,stop_area:IDFM:73297,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,288,stop_area:IDFM:67292,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,288,stop_area:IDFM:67292,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,29,stop_area:IDFM:65051,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,291,stop_area:IDFM:71718,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,291,stop_area:IDFM:71718,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,291,stop_area:IDFM:71718,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,293,stop_area:IDFM:60536,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,293,stop_area:IDFM:60536,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,295,stop_area:IDFM:63426,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,295,stop_area:IDFM:63426,TN_PA,line:IDFM:C01741,U
+CODE_STIF_ARRET,295,stop_area:IDFM:63426,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,296,stop_area:IDFM:70705,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,297,stop_area:IDFM:66436,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,297,stop_area:IDFM:66436,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,298,stop_area:IDFM:65669,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,298,stop_area:IDFM:65669,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,298,stop_area:IDFM:65669,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,299,stop_area:IDFM:60542,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,3,stop_area:IDFM:67131,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,30,stop_area:IDFM:66650,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,300,stop_area:IDFM:480950,TN_PA,line:IDFM:C02344,T13
+CODE_STIF_ARRET,301,stop_area:IDFM:66520,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,303,stop_area:IDFM:73625,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,303,stop_area:IDFM:73625,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,303,stop_area:IDFM:73625,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,303,stop_area:IDFM:73625,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,303,stop_area:IDFM:73625,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,304,stop_area:IDFM:68963,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,304,stop_area:IDFM:68963,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,305,stop_area:IDFM:66079,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,305,stop_area:IDFM:66079,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,307,stop_area:IDFM:60985,TN_PA,line:IDFM:C02529,T12
+CODE_STIF_ARRET,308,stop_area:IDFM:64195,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,308,stop_area:IDFM:64195,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,31,stop_area:IDFM:68293,TN_PA,line:IDFM:C02732,T14
+CODE_STIF_ARRET,311,stop_area:IDFM:67000,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,311,stop_area:IDFM:67000,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,313,stop_area:IDFM:59450,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,318,stop_area:IDFM:67476,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,318,stop_area:IDFM:67476,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,318,stop_area:IDFM:67476,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,32,stop_area:IDFM:72646,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,32,stop_area:IDFM:72646,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,32,stop_area:IDFM:72646,TN_PA,line:IDFM:C01843,T4
+CODE_STIF_ARRET,32,stop_area:IDFM:72646,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,320,stop_area:IDFM:70829,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,320,stop_area:IDFM:70829,TN_PA,line:IDFM:C01741,U
+CODE_STIF_ARRET,322,stop_area:IDFM:69254,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,322,stop_area:IDFM:69254,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,323,stop_area:IDFM:59830,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,323,stop_area:IDFM:59830,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,325,stop_area:IDFM:73844,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,326,stop_area:IDFM:69503,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,326,stop_area:IDFM:69503,TN_PA,line:IDFM:C01741,U
+CODE_STIF_ARRET,329,stop_area:IDFM:62667,TN_PA,line:IDFM:C02529,T12
+CODE_STIF_ARRET,33,stop_area:IDFM:65668,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,330,stop_area:IDFM:66741,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,330,stop_area:IDFM:66741,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,331,stop_area:IDFM:64199,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,331,stop_area:IDFM:64199,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,332,stop_area:IDFM:66798,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,334,stop_area:IDFM:69662,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,334,stop_area:IDFM:69662,TN_PA,line:IDFM:C02317,T9
+CODE_STIF_ARRET,335,stop_area:IDFM:62290,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,335,stop_area:IDFM:62290,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,335,stop_area:IDFM:62290,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,337,stop_area:IDFM:60454,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,338,stop_area:IDFM:66952,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,339,stop_area:IDFM:67924,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,34,stop_area:IDFM:67169,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,34,stop_area:IDFM:67169,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,340,stop_area:IDFM:60522,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,340,stop_area:IDFM:60522,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,341,stop_area:IDFM:61537,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,341,stop_area:IDFM:61537,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,342,stop_area:IDFM:69300,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,343,stop_area:IDFM:61826,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,343,stop_area:IDFM:61826,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,344,stop_area:IDFM:67196,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,346,stop_area:IDFM:67072,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,347,stop_area:IDFM:73439,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,347,stop_area:IDFM:73439,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,348,stop_area:IDFM:65994,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,348,stop_area:IDFM:65994,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,348,stop_area:IDFM:65994,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,35,stop_area:IDFM:63134,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,35,stop_area:IDFM:63134,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,352,stop_area:IDFM:70505,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,352,stop_area:IDFM:70505,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,352,stop_area:IDFM:70505,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,356,stop_area:IDFM:64883,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,356,stop_area:IDFM:64883,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,356,stop_area:IDFM:64883,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,356,stop_area:IDFM:64883,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,357,stop_area:IDFM:69065,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,357,stop_area:IDFM:69065,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,357,stop_area:IDFM:69065,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,360,stop_area:IDFM:69450,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,360,stop_area:IDFM:69450,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,361,stop_area:IDFM:73312,TN_PA,line:IDFM:C01843,T4
+CODE_STIF_ARRET,362,stop_area:IDFM:59470,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,364,stop_area:IDFM:64918,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,364,stop_area:IDFM:64918,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,364,stop_area:IDFM:64918,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,364,stop_area:IDFM:64918,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,364,stop_area:IDFM:64918,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,365,stop_area:IDFM:61630,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,365,stop_area:IDFM:61630,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,366,stop_area:IDFM:72652,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,366,stop_area:IDFM:72652,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,367,stop_area:IDFM:63240,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,367,stop_area:IDFM:63240,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,369,stop_area:IDFM:69196,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,369,stop_area:IDFM:69196,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,37,stop_area:IDFM:63404,TN_PA,line:IDFM:C02711,V
+CODE_STIF_ARRET,370,stop_area:IDFM:68653,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,370,stop_area:IDFM:68653,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,370,stop_area:IDFM:68653,TN_PA,line:IDFM:C02732,T14
+CODE_STIF_ARRET,372,stop_area:IDFM:71269,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,373,stop_area:IDFM:63989,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,376,stop_area:IDFM:73596,TN_PA,line:IDFM:C00563,CDG VAL
+CODE_STIF_ARRET,376,stop_area:IDFM:73596,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,377,stop_area:IDFM:73097,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,377,stop_area:IDFM:73097,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,378,stop_area:IDFM:64741,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,378,stop_area:IDFM:64741,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,378,stop_area:IDFM:64741,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,378,stop_area:IDFM:64741,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,378,stop_area:IDFM:64741,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,379,stop_area:IDFM:72383,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,379,stop_area:IDFM:72383,TN_PA,line:IDFM:C01795,T8
+CODE_STIF_ARRET,379,stop_area:IDFM:72383,TN_PA,line:IDFM:C01999,T11
+CODE_STIF_ARRET,38,stop_area:IDFM:66557,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,380,stop_area:IDFM:69136,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,380,stop_area:IDFM:69136,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,382,stop_area:IDFM:64301,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,388,stop_area:IDFM:73614,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,389,stop_area:IDFM:63352,TN_PA,line:IDFM:C02711,V
+CODE_STIF_ARRET,390,stop_area:IDFM:69677,TN_PA,line:IDFM:C01384,14
+CODE_STIF_ARRET,390,stop_area:IDFM:69677,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,391,stop_area:IDFM:69633,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,391,stop_area:IDFM:69633,TN_PA,line:IDFM:C01774,T7
+CODE_STIF_ARRET,392,stop_area:IDFM:69162,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,393,stop_area:IDFM:71545,TN_PA,line:IDFM:C01383,13
+CODE_STIF_ARRET,393,stop_area:IDFM:71545,TN_PA,line:IDFM:C01384,14
+CODE_STIF_ARRET,393,stop_area:IDFM:71545,TN_PA,line:IDFM:C01679,T3b
+CODE_STIF_ARRET,393,stop_area:IDFM:71545,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,394,stop_area:IDFM:60987,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,394,stop_area:IDFM:60987,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,396,stop_area:IDFM:60422,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,397,stop_area:IDFM:72225,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,398,stop_area:IDFM:60309,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,398,stop_area:IDFM:60309,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,399,stop_area:IDFM:59882,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,399,stop_area:IDFM:59882,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,4,stop_area:IDFM:61850,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,4,stop_area:IDFM:61850,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,40,stop_area:IDFM:63999,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,40,stop_area:IDFM:63999,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,400,stop_area:IDFM:66491,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,400,stop_area:IDFM:66491,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,402,stop_area:IDFM:67604,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,403,stop_area:IDFM:411363,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,405,stop_area:IDFM:411382,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,405,stop_area:IDFM:411382,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,407,stop_area:IDFM:411493,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,407,stop_area:IDFM:411493,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,409,stop_area:IDFM:411346,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,41,stop_area:IDFM:69487,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,414,stop_area:IDFM:411376,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,419,stop_area:IDFM:411330,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,419,stop_area:IDFM:411330,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,42,stop_area:IDFM:59678,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,42,stop_area:IDFM:59678,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,424,stop_area:IDFM:411496,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,424,stop_area:IDFM:411496,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,425,stop_area:IDFM:411343,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,426,stop_area:IDFM:411499,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,427,stop_area:IDFM:411429,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,427,stop_area:IDFM:411429,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,428,stop_area:IDFM:72126,TN_PA,line:IDFM:C01384,14
+CODE_STIF_ARRET,428,stop_area:IDFM:72126,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,429,stop_area:IDFM:411339,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,43,stop_area:IDFM:67325,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,43,stop_area:IDFM:67325,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,430,stop_area:IDFM:411388,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,430,stop_area:IDFM:411388,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,431,stop_area:IDFM:411349,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,436,stop_area:IDFM:411441,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,436,stop_area:IDFM:411441,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,436,stop_area:IDFM:411441,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,436,stop_area:IDFM:411441,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,44,stop_area:IDFM:68505,TN_PA,line:IDFM:C02732,T14
+CODE_STIF_ARRET,441,stop_area:IDFM:411397,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,441,stop_area:IDFM:411397,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,444,stop_area:IDFM:411391,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,444,stop_area:IDFM:411391,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,445,stop_area:IDFM:411406,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,445,stop_area:IDFM:411406,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,446,stop_area:IDFM:474151,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,446,stop_area:IDFM:474151,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,446,stop_area:IDFM:474151,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,448,stop_area:IDFM:411489,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,448,stop_area:IDFM:411489,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,452,stop_area:IDFM:411333,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,452,stop_area:IDFM:411333,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,453,stop_area:IDFM:411483,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,453,stop_area:IDFM:411483,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,454,stop_area:IDFM:74348,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,455,stop_area:IDFM:74127,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,455,stop_area:IDFM:74127,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,46,stop_area:IDFM:64945,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,460,stop_area:IDFM:411379,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,460,stop_area:IDFM:411379,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,464,stop_area:IDFM:68385,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,466,stop_area:IDFM:411385,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,466,stop_area:IDFM:411385,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,47,stop_area:IDFM:67839,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,47,stop_area:IDFM:67839,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,471,stop_area:IDFM:70945,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,472,stop_area:IDFM:65227,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,472,stop_area:IDFM:65227,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,472,stop_area:IDFM:65227,TN_PA,line:IDFM:C01999,T11
+CODE_STIF_ARRET,476,stop_area:IDFM:64589,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,476,stop_area:IDFM:64589,TN_PA,line:IDFM:C02344,T13
+CODE_STIF_ARRET,478,stop_area:IDFM:64514,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,479,stop_area:IDFM:64483,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,48,stop_area:IDFM:66795,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,48,stop_area:IDFM:66795,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,480,stop_area:IDFM:70902,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,481,stop_area:IDFM:70940,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,482,stop_area:IDFM:71347,TN_PA,line:IDFM:C01371,1
+CODE_STIF_ARRET,482,stop_area:IDFM:71347,TN_PA,line:IDFM:C01372,2
+CODE_STIF_ARRET,482,stop_area:IDFM:71347,TN_PA,line:IDFM:C01376,6
+CODE_STIF_ARRET,482,stop_area:IDFM:71347,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,483,stop_area:IDFM:478926,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,484,stop_area:IDFM:71673,TN_PA,line:IDFM:C01371,1
+CODE_STIF_ARRET,484,stop_area:IDFM:71673,TN_PA,line:IDFM:C01372,2
+CODE_STIF_ARRET,484,stop_area:IDFM:71673,TN_PA,line:IDFM:C01376,6
+CODE_STIF_ARRET,484,stop_area:IDFM:71673,TN_PA,line:IDFM:C01379,9
+CODE_STIF_ARRET,484,stop_area:IDFM:71673,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,485,stop_area:IDFM:71651,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,486,stop_area:IDFM:73190,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,487,stop_area:IDFM:73166,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,49,stop_area:IDFM:65663,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,490,stop_area:IDFM:68153,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,491,stop_area:IDFM:68123,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,492,stop_area:IDFM:68129,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,493,stop_area:IDFM:68105,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,494,stop_area:IDFM:68266,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,495,stop_area:IDFM:71630,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,496,stop_area:IDFM:71590,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,497,stop_area:IDFM:70640,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,498,stop_area:IDFM:70393,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,499,stop_area:IDFM:70359,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,500,stop_area:IDFM:73042,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,501,stop_area:IDFM:72998,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,503,stop_area:IDFM:72881,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,504,stop_area:IDFM:71161,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,505,stop_area:IDFM:71106,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,506,stop_area:IDFM:71056,TN_PA,line:IDFM:C01374,4
+CODE_STIF_ARRET,506,stop_area:IDFM:71056,TN_PA,line:IDFM:C01376,6
+CODE_STIF_ARRET,506,stop_area:IDFM:71056,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,507,stop_area:IDFM:70623,TN_PA,line:IDFM:C01391,T3a
+CODE_STIF_ARRET,507,stop_area:IDFM:70623,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,508,stop_area:IDFM:70543,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,509,stop_area:IDFM:70427,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,510,stop_area:IDFM:70263,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,513,stop_area:IDFM:69906,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,515,stop_area:IDFM:69759,TN_PA,line:IDFM:C01388,ORLYVAL
+CODE_STIF_ARRET,515,stop_area:IDFM:69759,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,516,stop_area:IDFM:69647,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,517,stop_area:IDFM:69622,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,518,stop_area:IDFM:63175,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,519,stop_area:IDFM:63067,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,520,stop_area:IDFM:63029,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,522,stop_area:IDFM:62892,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,523,stop_area:IDFM:62851,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,524,stop_area:IDFM:62825,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,525,stop_area:IDFM:62890,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,526,stop_area:IDFM:62951,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,527,stop_area:IDFM:62978,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,529,stop_area:IDFM:70133,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,530,stop_area:IDFM:427230,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,54,stop_area:IDFM:67180,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,57,stop_area:IDFM:63369,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,57,stop_area:IDFM:63369,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,58,stop_area:IDFM:67920,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,59,stop_area:IDFM:411486,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,62,stop_area:IDFM:66834,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,62,stop_area:IDFM:66834,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,63,stop_area:IDFM:71410,TN_PA,line:IDFM:C01374,4
+CODE_STIF_ARRET,63,stop_area:IDFM:71410,TN_PA,line:IDFM:C01375,5
+CODE_STIF_ARRET,63,stop_area:IDFM:71410,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,63,stop_area:IDFM:71410,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,63,stop_area:IDFM:71410,TN_PA,line:IDFM:C01738,K
+CODE_STIF_ARRET,63,stop_area:IDFM:71410,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,63,stop_area:IDFM:71410,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,63,stop_area:IDFM:71410,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,65,stop_area:IDFM:66659,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,65,stop_area:IDFM:66659,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,66,stop_area:IDFM:63523,TN_PA,line:IDFM:C02711,V
+CODE_STIF_ARRET,68,stop_area:IDFM:72073,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,68,stop_area:IDFM:72073,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,69,stop_area:IDFM:65910,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,695,stop_area:IDFM:73695,TN_PA,line:IDFM:C01377,7
+CODE_STIF_ARRET,70,stop_area:IDFM:62596,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,70,stop_area:IDFM:62596,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,70,stop_area:IDFM:62596,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,71,stop_area:IDFM:66095,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,72,stop_area:IDFM:71139,TN_PA,line:IDFM:C01374,4
+CODE_STIF_ARRET,72,stop_area:IDFM:71139,TN_PA,line:IDFM:C01376,6
+CODE_STIF_ARRET,72,stop_area:IDFM:71139,TN_PA,line:IDFM:C01382,12
+CODE_STIF_ARRET,72,stop_area:IDFM:71139,TN_PA,line:IDFM:C01383,13
+CODE_STIF_ARRET,72,stop_area:IDFM:71139,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,72,stop_area:IDFM:71139,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,72,stop_area:IDFM:71139,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,74,stop_area:IDFM:64194,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,74,stop_area:IDFM:64194,TN_PA,line:IDFM:C02370,TER Normandie
+CODE_STIF_ARRET,75,stop_area:IDFM:63812,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,75,stop_area:IDFM:63812,TN_PA,line:IDFM:C01736,N
+CODE_STIF_ARRET,75,stop_area:IDFM:63812,TN_PA,line:IDFM:C01741,U
+CODE_STIF_ARRET,75,stop_area:IDFM:63812,TN_PA,line:IDFM:C01744,TER Centre - Val de Loire
+CODE_STIF_ARRET,76,stop_area:IDFM:65985,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,77,stop_area:IDFM:60028,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,77,stop_area:IDFM:60028,TN_PA,line:IDFM:C01857,TER Centre - Val-de-Loire
+CODE_STIF_ARRET,79,stop_area:IDFM:68916,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,79,stop_area:IDFM:68916,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,80,stop_area:IDFM:66334,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,81,stop_area:IDFM:66321,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,82,stop_area:IDFM:65305,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,83,stop_area:IDFM:72598,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,83,stop_area:IDFM:72598,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,84,stop_area:IDFM:68980,TN_PA,line:IDFM:C01730,P
+CODE_STIF_ARRET,84,stop_area:IDFM:68980,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,85,stop_area:IDFM:68582,TN_PA,line:IDFM:C02732,T14
+CODE_STIF_ARRET,86,stop_area:IDFM:61094,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,86,stop_area:IDFM:61094,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,87,stop_area:IDFM:64405,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,88,stop_area:IDFM:65770,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,88,stop_area:IDFM:65770,TN_PA,line:IDFM:C01748,TER Normandie
+CODE_STIF_ARRET,88,stop_area:IDFM:65770,TN_PA,line:IDFM:C02375,TER Normandie
+CODE_STIF_ARRET,880,stop_area:IDFM:72057,TN_PA,line:IDFM:C01373,3
+CODE_STIF_ARRET,89,stop_area:IDFM:66803,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,89,stop_area:IDFM:66803,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,90,stop_area:IDFM:73620,TN_PA,line:IDFM:C01374,4
+CODE_STIF_ARRET,90,stop_area:IDFM:73620,TN_PA,line:IDFM:C01727,C
+CODE_STIF_ARRET,90,stop_area:IDFM:73620,TN_PA,line:IDFM:C01743,B
+CODE_STIF_ARRET,92,stop_area:IDFM:71422,TN_PA,line:IDFM:C01390,T2
+CODE_STIF_ARRET,92,stop_area:IDFM:71422,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,92,stop_area:IDFM:71422,TN_PA,line:IDFM:C01741,U
+CODE_STIF_ARRET,93,stop_area:IDFM:72323,TN_PA,line:IDFM:C01389,T1
+CODE_STIF_ARRET,93,stop_area:IDFM:72323,TN_PA,line:IDFM:C01728,D
+CODE_STIF_ARRET,93,stop_area:IDFM:72323,TN_PA,line:IDFM:C01737,H
+CODE_STIF_ARRET,93,stop_area:IDFM:72323,TN_PA,line:IDFM:C01746,TER Hauts-de-France
+CODE_STIF_ARRET,93,stop_area:IDFM:72323,TN_PA,line:IDFM:C01795,T8
+CODE_STIF_ARRET,93,stop_area:IDFM:72323,TN_PA,line:IDFM:C01863,TER Hauts-de-France
+CODE_STIF_ARRET,94,stop_area:IDFM:66858,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,94,stop_area:IDFM:66858,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,95,stop_area:IDFM:65399,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,96,stop_area:IDFM:73604,TN_PA,line:IDFM:C01739,J
+CODE_STIF_ARRET,96,stop_area:IDFM:73604,TN_PA,line:IDFM:C01740,L
+CODE_STIF_ARRET,96,stop_area:IDFM:73604,TN_PA,line:IDFM:C01742,A
+CODE_STIF_ARRET,966,stop_area:IDFM:72358,TN_PA,line:IDFM:C01383,13
+CODE_STIF_ARRET,97,stop_area:IDFM:61318,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,97,stop_area:IDFM:61318,TN_PA,line:IDFM:C02368,TER Centre - Val de Loire
+CODE_STIF_ARRET,98,stop_area:IDFM:61450,TN_PA,line:IDFM:C01731,R
+CODE_STIF_ARRET,98,stop_area:IDFM:61450,TN_PA,line:IDFM:C01745,TER Bourgogne - Franche-Comté
+CODE_STIF_ARRET,99,stop_area:IDFM:72037,TN_PA,line:IDFM:C01729,E
+CODE_STIF_ARRET,99,stop_area:IDFM:72037,TN_PA,line:IDFM:C01747,TER Grand-Est
+CODE_STIF_ARRET,99,stop_area:IDFM:72037,TN_PA,line:IDFM:C01843,T4
